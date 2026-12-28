@@ -1,0 +1,609 @@
+{
+ "id": "zh-03",
+ "title": "Pinyin: những âm dễ nhầm",
+ "titleEn": "Pinyin: sounds that trip you up",
+ "names": [
+  "小明",
+  "安娜",
+  "小红"
+ ],
+ "vocab": [
+  {
+   "id": "zh-shi",
+   "text": "是",
+   "reading": "shì",
+   "vi": "là",
+   "en": "to be",
+   "note": "Hán Việt: thị. Âm sh: cong lưỡi lên."
+  },
+  {
+   "id": "zh-si",
+   "text": "四",
+   "reading": "sì",
+   "vi": "bốn",
+   "en": "four",
+   "note": "Hán Việt: tứ. Âm s: lưỡi thẳng, chạm sau răng."
+  },
+  {
+   "id": "zh-shi-3",
+   "text": "十",
+   "reading": "shí",
+   "vi": "mười",
+   "en": "ten",
+   "note": "Hán Việt: thập. Khác 四 ở cả âm đầu lẫn thanh."
+  },
+  {
+   "id": "zh-qi",
+   "text": "七",
+   "reading": "qī",
+   "vi": "bảy",
+   "en": "seven",
+   "note": "Hán Việt: thất. Âm q: như “ch” nhưng bật hơi mạnh."
+  },
+  {
+   "id": "zh-chi",
+   "text": "吃",
+   "reading": "chī",
+   "vi": "ăn",
+   "en": "to eat",
+   "note": "Hán Việt: ngật. Có bộ khẩu 口."
+  },
+  {
+   "id": "zh-he",
+   "text": "喝",
+   "reading": "hē",
+   "vi": "uống",
+   "en": "to drink",
+   "note": "Hán Việt: hát. Cũng có bộ khẩu 口."
+  },
+  {
+   "id": "zh-cha",
+   "text": "茶",
+   "reading": "chá",
+   "vi": "trà",
+   "en": "tea",
+   "note": "Hán Việt: trà. Âm ch: cong lưỡi, bật hơi."
+  },
+  {
+   "id": "zh-cai",
+   "text": "菜",
+   "reading": "cài",
+   "vi": "món ăn, rau",
+   "en": "dish, vegetable",
+   "note": "Hán Việt: thái. Âm c: lưỡi thẳng, bật hơi."
+  },
+  {
+   "id": "zh-shui",
+   "text": "水",
+   "reading": "shuǐ",
+   "vi": "nước",
+   "en": "water",
+   "note": "Hán Việt: thủy."
+  },
+  {
+   "id": "zh-fan",
+   "text": "饭",
+   "reading": "fàn",
+   "vi": "cơm",
+   "en": "rice, meal",
+   "note": "Hán Việt: phạn. 吃饭 là “ăn cơm”."
+  },
+  {
+   "id": "zh-ji",
+   "text": "鸡",
+   "reading": "jī",
+   "vi": "gà",
+   "en": "chicken",
+   "note": "Hán Việt: kê. Âm j: như “ch” tiếng Việt, không bật hơi."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Ba nhóm âm đầu",
+   "explain": "Cong lưỡi: zh, ch, sh (gần “tr”, “tr” bật hơi, “s” cong lưỡi). Lưỡi thẳng sau răng: z, c, s (gần “ch” đọc với đầu lưỡi sát răng, “x” bật hơi mạnh, “x”). Mặt lưỡi áp vòm miệng, môi như đang cười: j, q, x (gần “ch”, “ch” bật hơi, “x” nhẹ). Hãy đặt tờ giấy trước miệng: ch, c, q phải làm giấy rung.",
+   "explainEn": "Curl the tongue for zh, ch, sh. Keep it flat behind the teeth for z, c, s. Smile for j, q, x. Paper held at your lips should move for ch, c and q.",
+   "examples": [
+    {
+     "text": "四",
+     "reading": "Sì",
+     "vi": "bốn: lưỡi thẳng",
+     "en": "four: flat tongue",
+     "tokens": [
+      {
+       "text": "四",
+       "reading": "sì"
+      }
+     ]
+    },
+    {
+     "text": "十",
+     "reading": "Shí",
+     "vi": "mười: cong lưỡi",
+     "en": "ten: curled tongue",
+     "tokens": [
+      {
+       "text": "十",
+       "reading": "shí"
+      }
+     ]
+    },
+    {
+     "text": "茶",
+     "reading": "Chá",
+     "vi": "trà: cong lưỡi",
+     "en": "tea: curled tongue",
+     "tokens": [
+      {
+       "text": "茶",
+       "reading": "chá"
+      }
+     ]
+    },
+    {
+     "text": "菜",
+     "reading": "Cài",
+     "vi": "món ăn: lưỡi thẳng",
+     "en": "dish: flat tongue",
+     "tokens": [
+      {
+       "text": "菜",
+       "reading": "cài"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Người + hành động + vật",
+   "explain": "Trật tự giống tiếng Việt: “tôi uống trà”. Động từ không đổi theo người hay thời gian.",
+   "explainEn": "Word order is subject, verb, object. Verbs never change form.",
+   "examples": [
+    {
+     "text": "我喝茶。",
+     "reading": "Wǒ hē chá.",
+     "vi": "Tôi uống trà.",
+     "en": "I drink tea.",
+     "tokens": [
+      {
+       "text": "我",
+       "reading": "wǒ"
+      },
+      {
+       "text": "喝",
+       "reading": "hē"
+      },
+      {
+       "text": "茶",
+       "reading": "chá"
+      }
+     ]
+    },
+    {
+     "text": "他不喝茶。",
+     "reading": "Tā bù hē chá.",
+     "vi": "Anh ấy không uống trà.",
+     "en": "He does not drink tea.",
+     "tokens": [
+      {
+       "text": "他",
+       "reading": "tā"
+      },
+      {
+       "text": "不",
+       "reading": "bù"
+      },
+      {
+       "text": "喝",
+       "reading": "hē"
+      },
+      {
+       "text": "茶",
+       "reading": "chá"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "text": "我喝茶。",
+   "reading": "Wǒ hē chá.",
+   "vi": "Tôi uống trà.",
+   "en": "I drink tea.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "喝",
+     "reading": "hē"
+    },
+    {
+     "text": "茶",
+     "reading": "chá"
+    }
+   ]
+  },
+  {
+   "text": "他吃饭。",
+   "reading": "Tā chī fàn.",
+   "vi": "Anh ấy ăn cơm.",
+   "en": "He eats rice.",
+   "tokens": [
+    {
+     "text": "他",
+     "reading": "tā"
+    },
+    {
+     "text": "吃",
+     "reading": "chī"
+    },
+    {
+     "text": "饭",
+     "reading": "fàn"
+    }
+   ]
+  },
+  {
+   "text": "你喝水吗？",
+   "reading": "Nǐ hē shuǐ ma?",
+   "vi": "Bạn uống nước không?",
+   "en": "Do you drink water?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "喝",
+     "reading": "hē"
+    },
+    {
+     "text": "水",
+     "reading": "shuǐ"
+    },
+    {
+     "text": "吗",
+     "reading": "ma"
+    }
+   ]
+  },
+  {
+   "text": "我不吃鸡。",
+   "reading": "Wǒ bù chī jī.",
+   "vi": "Tôi không ăn gà.",
+   "en": "I do not eat chicken.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "不",
+     "reading": "bù"
+    },
+    {
+     "text": "吃",
+     "reading": "chī"
+    },
+    {
+     "text": "鸡",
+     "reading": "jī"
+    }
+   ]
+  },
+  {
+   "text": "她是安娜。",
+   "reading": "Tā shì Ānnà.",
+   "vi": "Cô ấy là Anna.",
+   "en": "She is Anna.",
+   "tokens": [
+    {
+     "text": "她",
+     "reading": "tā"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "安娜",
+     "reading": "Ānnà"
+    }
+   ]
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "你喝茶吗？",
+   "reading": "Nǐ hē chá ma?",
+   "vi": "Bạn uống trà không?",
+   "en": "Do you drink tea?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "喝",
+     "reading": "hē"
+    },
+    {
+     "text": "茶",
+     "reading": "chá"
+    },
+    {
+     "text": "吗",
+     "reading": "ma"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "谢谢，我喝水。",
+   "reading": "Xièxie, wǒ hē shuǐ.",
+   "vi": "Cảm ơn, tôi uống nước.",
+   "en": "Thank you, I will have water.",
+   "tokens": [
+    {
+     "text": "谢谢",
+     "reading": "xièxie"
+    },
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "喝",
+     "reading": "hē"
+    },
+    {
+     "text": "水",
+     "reading": "shuǐ"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "你吃鸡吗？",
+   "reading": "Nǐ chī jī ma?",
+   "vi": "Bạn ăn gà không?",
+   "en": "Do you eat chicken?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "吃",
+     "reading": "chī"
+    },
+    {
+     "text": "鸡",
+     "reading": "jī"
+    },
+    {
+     "text": "吗",
+     "reading": "ma"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "我不吃鸡，我吃菜。",
+   "reading": "Wǒ bù chī jī, wǒ chī cài.",
+   "vi": "Tôi không ăn gà, tôi ăn rau.",
+   "en": "I do not eat chicken, I eat vegetables.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "不",
+     "reading": "bù"
+    },
+    {
+     "text": "吃",
+     "reading": "chī"
+    },
+    {
+     "text": "鸡",
+     "reading": "jī"
+    },
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "吃",
+     "reading": "chī"
+    },
+    {
+     "text": "菜",
+     "reading": "cài"
+    }
+   ]
+  }
+ ],
+ "reading": {
+  "title": "Bữa cơm",
+  "titleEn": "A meal",
+  "lines": [
+   {
+    "text": "我是小红。",
+    "reading": "Wǒ shì Xiǎohóng.",
+    "vi": "Tôi là Tiểu Hồng.",
+    "en": "I am Xiaohong.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "小红",
+      "reading": "Xiǎohóng"
+     }
+    ]
+   },
+   {
+    "text": "我吃饭，喝茶。",
+    "reading": "Wǒ chī fàn, hē chá.",
+    "vi": "Tôi ăn cơm, uống trà.",
+    "en": "I eat rice and drink tea.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "吃",
+      "reading": "chī"
+     },
+     {
+      "text": "饭",
+      "reading": "fàn"
+     },
+     {
+      "text": "喝",
+      "reading": "hē"
+     },
+     {
+      "text": "茶",
+      "reading": "chá"
+     }
+    ]
+   },
+   {
+    "text": "小明吃鸡，喝水。",
+    "reading": "Xiǎomíng chī jī, hē shuǐ.",
+    "vi": "Tiểu Minh ăn gà, uống nước.",
+    "en": "Xiaoming eats chicken and drinks water.",
+    "tokens": [
+     {
+      "text": "小明",
+      "reading": "Xiǎomíng"
+     },
+     {
+      "text": "吃",
+      "reading": "chī"
+     },
+     {
+      "text": "鸡",
+      "reading": "jī"
+     },
+     {
+      "text": "喝",
+      "reading": "hē"
+     },
+     {
+      "text": "水",
+      "reading": "shuǐ"
+     }
+    ]
+   },
+   {
+    "text": "他不喝茶。",
+    "reading": "Tā bù hē chá.",
+    "vi": "Anh ấy không uống trà.",
+    "en": "He does not drink tea.",
+    "tokens": [
+     {
+      "text": "他",
+      "reading": "tā"
+     },
+     {
+      "text": "不",
+      "reading": "bù"
+     },
+     {
+      "text": "喝",
+      "reading": "hē"
+     },
+     {
+      "text": "茶",
+      "reading": "chá"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "Tiểu Hồng uống gì?",
+    "questionEn": "What does Xiaohong drink?",
+    "options": [
+     {
+      "text": "水",
+      "reading": "shuǐ"
+     },
+     {
+      "text": "茶",
+      "reading": "chá"
+     },
+     {
+      "text": "菜",
+      "reading": "cài"
+     }
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Ai ăn gà?",
+    "questionEn": "Who eats chicken?",
+    "options": [
+     {
+      "text": "小明",
+      "reading": "Xiǎomíng"
+     },
+     {
+      "text": "小红",
+      "reading": "Xiǎohóng"
+     },
+     {
+      "text": "安娜",
+      "reading": "Ānnà"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Ai không uống trà?",
+    "questionEn": "Who does not drink tea?",
+    "options": [
+     {
+      "text": "小红",
+      "reading": "Xiǎohóng"
+     },
+     {
+      "text": "安娜",
+      "reading": "Ānnà"
+     },
+     {
+      "text": "小明",
+      "reading": "Xiǎomíng"
+     }
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

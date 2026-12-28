@@ -1,0 +1,700 @@
+{
+ "id": "zh-05",
+ "title": "Tôi là người Việt Nam",
+ "titleEn": "I am Vietnamese",
+ "names": [
+  "小明",
+  "安娜",
+  "小红"
+ ],
+ "vocab": [
+  {
+   "id": "zh-yuenan",
+   "text": "越南",
+   "reading": "Yuènán",
+   "vi": "Việt Nam",
+   "en": "Vietnam",
+   "note": "Hán Việt: Việt Nam."
+  },
+  {
+   "id": "zh-zhongguo",
+   "text": "中国",
+   "reading": "Zhōngguó",
+   "vi": "Trung Quốc",
+   "en": "China",
+   "note": "Hán Việt: Trung Quốc."
+  },
+  {
+   "id": "zh-meiguo",
+   "text": "美国",
+   "reading": "Měiguó",
+   "vi": "Mỹ",
+   "en": "the USA",
+   "note": "Hán Việt: Mỹ quốc."
+  },
+  {
+   "id": "zh-ren",
+   "text": "人",
+   "reading": "rén",
+   "vi": "người",
+   "en": "person",
+   "note": "Hán Việt: nhân. Hình người đang bước."
+  },
+  {
+   "id": "zh-na",
+   "text": "哪",
+   "reading": "nǎ",
+   "vi": "nào",
+   "en": "which",
+   "note": "Có bộ khẩu 口. 哪国人 là “người nước nào”."
+  },
+  {
+   "id": "zh-guo",
+   "text": "国",
+   "reading": "guó",
+   "vi": "nước, quốc gia",
+   "en": "country",
+   "note": "Hán Việt: quốc."
+  },
+  {
+   "id": "zh-hui",
+   "text": "会",
+   "reading": "huì",
+   "vi": "biết (làm gì)",
+   "en": "can, know how to",
+   "note": "Hán Việt: hội."
+  },
+  {
+   "id": "zh-shuo",
+   "text": "说",
+   "reading": "shuō",
+   "vi": "nói",
+   "en": "to speak",
+   "note": "Hán Việt: thuyết."
+  },
+  {
+   "id": "zh-zhongwen",
+   "text": "中文",
+   "reading": "Zhōngwén",
+   "vi": "tiếng Hoa",
+   "en": "Chinese language",
+   "note": "Hán Việt: Trung văn."
+  },
+  {
+   "id": "zh-yingwen",
+   "text": "英文",
+   "reading": "Yīngwén",
+   "vi": "tiếng Anh",
+   "en": "English language",
+   "note": "Hán Việt: Anh văn."
+  },
+  {
+   "id": "zh-yidianr",
+   "text": "一点儿",
+   "reading": "yìdiǎnr",
+   "vi": "một chút",
+   "en": "a little",
+   "note": "Hán Việt: nhất điểm nhi. Chữ 儿 làm âm cuối cong lưỡi."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Tên nước + 人",
+   "explain": "Ngược với tiếng Việt: “người Việt Nam” nói là 越南人, tức “Việt Nam – người”.",
+   "explainEn": "Add 人 after a country to get the nationality.",
+   "examples": [
+    {
+     "text": "越南人",
+     "reading": "Yuènán rén",
+     "vi": "người Việt Nam",
+     "en": "Vietnamese person",
+     "tokens": [
+      {
+       "text": "越南",
+       "reading": "Yuènán"
+      },
+      {
+       "text": "人",
+       "reading": "rén"
+      }
+     ]
+    },
+    {
+     "text": "中国人",
+     "reading": "Zhōngguó rén",
+     "vi": "người Trung Quốc",
+     "en": "Chinese person",
+     "tokens": [
+      {
+       "text": "中国",
+       "reading": "Zhōngguó"
+      },
+      {
+       "text": "人",
+       "reading": "rén"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "是 và 不是",
+   "explain": "是 là “là”. Phủ định là 不是 (bú shì), vì 是 mang thanh 4 nên 不 đọc thành bú.",
+   "explainEn": "是 means “to be” with nouns. The negative is 不是, read bú shì.",
+   "examples": [
+    {
+     "text": "她不是中国人。",
+     "reading": "Tā bú shì Zhōngguó rén.",
+     "vi": "Cô ấy không phải người Trung Quốc.",
+     "en": "She is not Chinese.",
+     "tokens": [
+      {
+       "text": "她",
+       "reading": "tā"
+      },
+      {
+       "text": "不",
+       "reading": "bú"
+      },
+      {
+       "text": "是",
+       "reading": "shì"
+      },
+      {
+       "text": "中国",
+       "reading": "Zhōngguó"
+      },
+      {
+       "text": "人",
+       "reading": "rén"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "会 + động từ",
+   "explain": "会 là biết làm nhờ học, như biết nói một thứ tiếng.",
+   "explainEn": "会 is for skills you have learned, such as a language.",
+   "examples": [
+    {
+     "text": "我会说英文。",
+     "reading": "Wǒ huì shuō Yīngwén.",
+     "vi": "Tôi biết nói tiếng Anh.",
+     "en": "I can speak English.",
+     "tokens": [
+      {
+       "text": "我",
+       "reading": "wǒ"
+      },
+      {
+       "text": "会",
+       "reading": "huì"
+      },
+      {
+       "text": "说",
+       "reading": "shuō"
+      },
+      {
+       "text": "英文",
+       "reading": "Yīngwén"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "text": "你是哪国人？",
+   "reading": "Nǐ shì nǎ guó rén?",
+   "vi": "Bạn là người nước nào?",
+   "en": "What is your nationality?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "哪",
+     "reading": "nǎ"
+    },
+    {
+     "text": "国",
+     "reading": "guó"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    }
+   ]
+  },
+  {
+   "text": "我是越南人。",
+   "reading": "Wǒ shì Yuènán rén.",
+   "vi": "Tôi là người Việt Nam.",
+   "en": "I am Vietnamese.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "越南",
+     "reading": "Yuènán"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    }
+   ]
+  },
+  {
+   "text": "他不是中国人。",
+   "reading": "Tā bú shì Zhōngguó rén.",
+   "vi": "Anh ấy không phải người Trung Quốc.",
+   "en": "He is not Chinese.",
+   "tokens": [
+    {
+     "text": "他",
+     "reading": "tā"
+    },
+    {
+     "text": "不",
+     "reading": "bú"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "中国",
+     "reading": "Zhōngguó"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    }
+   ]
+  },
+  {
+   "text": "你会说中文吗？",
+   "reading": "Nǐ huì shuō Zhōngwén ma?",
+   "vi": "Bạn biết nói tiếng Hoa không?",
+   "en": "Can you speak Chinese?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "会",
+     "reading": "huì"
+    },
+    {
+     "text": "说",
+     "reading": "shuō"
+    },
+    {
+     "text": "中文",
+     "reading": "Zhōngwén"
+    },
+    {
+     "text": "吗",
+     "reading": "ma"
+    }
+   ]
+  },
+  {
+   "text": "我会说一点儿中文。",
+   "reading": "Wǒ huì shuō yìdiǎnr Zhōngwén.",
+   "vi": "Tôi biết nói một chút tiếng Hoa.",
+   "en": "I can speak a little Chinese.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "会",
+     "reading": "huì"
+    },
+    {
+     "text": "说",
+     "reading": "shuō"
+    },
+    {
+     "text": "一点儿",
+     "reading": "yìdiǎnr"
+    },
+    {
+     "text": "中文",
+     "reading": "Zhōngwén"
+    }
+   ]
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "你是哪国人？",
+   "reading": "Nǐ shì nǎ guó rén?",
+   "vi": "Bạn là người nước nào?",
+   "en": "What is your nationality?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "哪",
+     "reading": "nǎ"
+    },
+    {
+     "text": "国",
+     "reading": "guó"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "我是美国人。你呢？",
+   "reading": "Wǒ shì Měiguó rén. Nǐ ne?",
+   "vi": "Tôi là người Mỹ. Còn bạn?",
+   "en": "I am American. And you?",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "美国",
+     "reading": "Měiguó"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    },
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "呢",
+     "reading": "ne"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "我是中国人。你会说中文吗？",
+   "reading": "Wǒ shì Zhōngguó rén. Nǐ huì shuō Zhōngwén ma?",
+   "vi": "Tôi là người Trung Quốc. Bạn biết nói tiếng Hoa không?",
+   "en": "I am Chinese. Can you speak Chinese?",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "中国",
+     "reading": "Zhōngguó"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    },
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "会",
+     "reading": "huì"
+    },
+    {
+     "text": "说",
+     "reading": "shuō"
+    },
+    {
+     "text": "中文",
+     "reading": "Zhōngwén"
+    },
+    {
+     "text": "吗",
+     "reading": "ma"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "我会说一点儿。",
+   "reading": "Wǒ huì shuō yìdiǎnr.",
+   "vi": "Tôi biết nói một chút.",
+   "en": "I can speak a little.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "会",
+     "reading": "huì"
+    },
+    {
+     "text": "说",
+     "reading": "shuō"
+    },
+    {
+     "text": "一点儿",
+     "reading": "yìdiǎnr"
+    }
+   ]
+  }
+ ],
+ "reading": {
+  "title": "Ba người bạn",
+  "titleEn": "Three people",
+  "lines": [
+   {
+    "text": "我叫小红，我是越南人。",
+    "reading": "Wǒ jiào Xiǎohóng, wǒ shì Yuènán rén.",
+    "vi": "Tôi tên là Tiểu Hồng, tôi là người Việt Nam.",
+    "en": "My name is Xiaohong and I am Vietnamese.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "叫",
+      "reading": "jiào"
+     },
+     {
+      "text": "小红",
+      "reading": "Xiǎohóng"
+     },
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "越南",
+      "reading": "Yuènán"
+     },
+     {
+      "text": "人",
+      "reading": "rén"
+     }
+    ]
+   },
+   {
+    "text": "我会说英文，也会说一点儿中文。",
+    "reading": "Wǒ huì shuō Yīngwén, yě huì shuō yìdiǎnr Zhōngwén.",
+    "vi": "Tôi biết nói tiếng Anh, cũng biết một chút tiếng Hoa.",
+    "en": "I speak English, and a little Chinese too.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "会",
+      "reading": "huì"
+     },
+     {
+      "text": "说",
+      "reading": "shuō"
+     },
+     {
+      "text": "英文",
+      "reading": "Yīngwén"
+     },
+     {
+      "text": "也",
+      "reading": "yě"
+     },
+     {
+      "text": "会",
+      "reading": "huì"
+     },
+     {
+      "text": "说",
+      "reading": "shuō"
+     },
+     {
+      "text": "一点儿",
+      "reading": "yìdiǎnr"
+     },
+     {
+      "text": "中文",
+      "reading": "Zhōngwén"
+     }
+    ]
+   },
+   {
+    "text": "安娜是美国人。",
+    "reading": "Ānnà shì Měiguó rén.",
+    "vi": "Anna là người Mỹ.",
+    "en": "Anna is American.",
+    "tokens": [
+     {
+      "text": "安娜",
+      "reading": "Ānnà"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "美国",
+      "reading": "Měiguó"
+     },
+     {
+      "text": "人",
+      "reading": "rén"
+     }
+    ]
+   },
+   {
+    "text": "小明是中国人，他不会说英文。",
+    "reading": "Xiǎomíng shì Zhōngguó rén, tā bú huì shuō Yīngwén.",
+    "vi": "Tiểu Minh là người Trung Quốc, anh ấy không biết nói tiếng Anh.",
+    "en": "Xiaoming is Chinese and cannot speak English.",
+    "tokens": [
+     {
+      "text": "小明",
+      "reading": "Xiǎomíng"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "中国",
+      "reading": "Zhōngguó"
+     },
+     {
+      "text": "人",
+      "reading": "rén"
+     },
+     {
+      "text": "他",
+      "reading": "tā"
+     },
+     {
+      "text": "不",
+      "reading": "bú"
+     },
+     {
+      "text": "会",
+      "reading": "huì"
+     },
+     {
+      "text": "说",
+      "reading": "shuō"
+     },
+     {
+      "text": "英文",
+      "reading": "Yīngwén"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "Tiểu Hồng là người nước nào?",
+    "questionEn": "Where is Xiaohong from?",
+    "options": [
+     {
+      "text": "中国",
+      "reading": "Zhōngguó"
+     },
+     {
+      "text": "美国",
+      "reading": "Měiguó"
+     },
+     {
+      "text": "越南",
+      "reading": "Yuènán"
+     }
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Ai không biết nói tiếng Anh?",
+    "questionEn": "Who cannot speak English?",
+    "options": [
+     {
+      "text": "小明",
+      "reading": "Xiǎomíng"
+     },
+     {
+      "text": "安娜",
+      "reading": "Ānnà"
+     },
+     {
+      "text": "小红",
+      "reading": "Xiǎohóng"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Tiểu Hồng nói tiếng Hoa thế nào?",
+    "questionEn": "How is Xiaohong’s Chinese?",
+    "options": [
+     {
+      "vi": "Không biết",
+      "en": "None"
+     },
+     {
+      "vi": "Một chút",
+      "en": "A little"
+     }
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}
