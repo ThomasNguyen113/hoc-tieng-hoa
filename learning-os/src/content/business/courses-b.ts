@@ -1,0 +1,116 @@
+import { bi, line, phrase, words, type BusinessCourse } from './types';
+
+export const COURSES_B: BusinessCourse[] = [
+  {
+    id: 'supplier', scenario: 'supplier-meeting',
+    title: bi('Quản lý nhà cung cấp', 'Supplier Management'), titleZh: { text: '供应商管理', reading: 'gōngyìngshāng guǎnlǐ' },
+    goal: bi('Đánh giá nhà cung cấp và theo dõi việc giao hàng.', 'Evaluate suppliers and follow up on delivery.'),
+    words: words('supplier', [
+      ['供应商/gōngyìngshāng', 'nhà cung cấp', 'supplier', 'n', 2, ['他们/tāmen 是/shì 我们/wǒmen 的/de 供应商/gōngyìngshāng 。', 'Họ là nhà cung cấp của chúng tôi.', 'They are our supplier.']],
+      ['评估/pínggū', 'đánh giá', 'to evaluate', 'v', 3, ['我们/wǒmen 每/měi 年/nián 评估/pínggū 供应商/gōngyìngshāng 。', 'Mỗi năm chúng tôi đánh giá nhà cung cấp.', 'We evaluate suppliers every year.']],
+      ['审核/shěnhé', 'đánh giá, kiểm tra (hệ thống)', 'audit', 'v/n', 3, ['下/xià 周/zhōu 我们/wǒmen 去/qù 工厂/gōngchǎng 审核/shěnhé 。', 'Tuần sau chúng tôi đến nhà máy đánh giá.', 'Next week we will audit the factory.']],
+      ['样品/yàngpǐn', 'hàng mẫu', 'sample', 'n', 2, ['请/qǐng 先/xiān 发/fā 样品/yàngpǐn 。', 'Xin gửi hàng mẫu trước.', 'Please send a sample first.']],
+      ['要求/yāoqiú', 'yêu cầu', 'requirement; to require', 'n/v', 2, ['这/zhè 是/shì 我们/wǒmen 的/de 要求/yāoqiú 。', 'Đây là yêu cầu của chúng tôi.', 'These are our requirements.']],
+      ['能力/nénglì', 'năng lực', 'capability', 'n', 2, ['这个/zhège 供应商/gōngyìngshāng 能力/nénglì 很/hěn 强/qiáng 。', 'Nhà cung cấp này năng lực rất mạnh.', 'This supplier is very capable.']],
+      ['准时/zhǔnshí', 'đúng giờ, đúng hạn', 'on time', 'adj', 1, ['请/qǐng 准时/zhǔnshí 交货/jiāohuò 。', 'Xin giao hàng đúng hạn.', 'Please deliver on time.']],
+      ['交货/jiāohuò', 'giao hàng', 'to deliver goods', 'v', 1, ['什么/shénme 时候/shíhou 可以/kěyǐ 交货/jiāohuò ？', 'Khi nào có thể giao hàng?', 'When can you deliver?']],
+      ['证书/zhèngshū', 'chứng chỉ', 'certificate', 'n', 2, ['你们/nǐmen 有/yǒu 质量/zhìliàng 证书/zhèngshū 吗/ma ？', 'Các anh có chứng chỉ chất lượng không?', 'Do you have a quality certificate?']],
+      ['改进/gǎijìn', 'cải tiến', 'to improve', 'v', 2, ['这/zhè 个/ge 地方/dìfang 需要/xūyào 改进/gǎijìn 。', 'Chỗ này cần cải tiến.', 'This area needs improvement.']],
+      ['成本/chéngběn', 'chi phí, giá thành', 'cost', 'n', 2, ['成本/chéngběn 太/tài 高/gāo 了/le 。', 'Chi phí cao quá.', 'The cost is too high.']],
+      ['服务/fúwù', 'dịch vụ', 'service', 'n/v', 1, ['他们/tāmen 的/de 服务/fúwù 很/hěn 好/hǎo 。', 'Dịch vụ của họ rất tốt.', 'Their service is very good.']],
+    ]),
+    dialogue: [
+      line('阮/Ruǎn', '我们/wǒmen 在/zài 找/zhǎo 新/xīn 的/de 供应商/gōngyìngshāng 。', 'Chúng tôi đang tìm nhà cung cấp mới.', 'We are looking for a new supplier.'),
+      line('陈总/Chén_zǒng', '我们/wǒmen 工厂/gōngchǎng 有/yǒu 十五/shíwǔ 年/nián 经验/jīngyàn 。', 'Nhà máy chúng tôi có 15 năm kinh nghiệm.', 'Our factory has 15 years of experience.'),
+      line('阮/Ruǎn', '你们/nǐmen 有/yǒu 质量/zhìliàng 证书/zhèngshū 吗/ma ？', 'Các anh có chứng chỉ chất lượng không?', 'Do you have a quality certificate?'),
+      line('陈总/Chén_zǒng', '有/yǒu 。 我/wǒ 发/fā 给/gěi 您/nín 。', 'Có. Tôi sẽ gửi cho ông/bà.', 'Yes. I will send it to you.'),
+      line('阮/Ruǎn', '请/qǐng 先/xiān 发/fā 样品/yàngpǐn 。 下/xià 周/zhōu 我们/wǒmen 去/qù 审核/shěnhé 。', 'Xin gửi mẫu trước. Tuần sau chúng tôi đến đánh giá.', 'Please send a sample first. We will come for an audit next week.'),
+      line('陈总/Chén_zǒng', '没/méi 问题/wèntí ， 欢迎/huānyíng 您/nín ！', 'Không vấn đề, hoan nghênh ông/bà!', 'No problem. You are welcome!'),
+    ],
+    reading: { title: bi('Phiếu đánh giá nhà cung cấp', 'Supplier evaluation'), lines: [
+      phrase('供应商/gōngyìngshāng ： 新华/Xīnhuá 家具厂/jiājùchǎng 。', 'Nhà cung cấp: Xưởng nội thất Tân Hoa.', 'Supplier: Xinhua Furniture Factory.'),
+      phrase('质量/zhìliàng ： 好/hǎo 。 价格/jiàgé ： 有点儿/yǒudiǎnr 高/gāo 。', 'Chất lượng: tốt. Giá: hơi cao.', 'Quality: good. Price: a little high.'),
+      phrase('交货/jiāohuò ： 不/bù 准时/zhǔnshí ， 需要/xūyào 改进/gǎijìn 。', 'Giao hàng: không đúng hạn, cần cải tiến.', 'Delivery: not on time, needs improvement.')],
+      questions: [
+        { q: bi('Điểm nào cần cải tiến?', 'What needs improvement?'), options: [bi('Chất lượng', 'Quality'), bi('Giao hàng', 'Delivery'), bi('Dịch vụ', 'Service')], answer: 1 },
+        { q: bi('Giá thế nào?', 'How is the price?'), options: [bi('Hơi cao', 'A little high'), bi('Rất rẻ', 'Very cheap'), bi('Chưa biết', 'Unknown')], answer: 0 }] },
+    writing: { task: bi('Viết hai câu: xin hàng mẫu và hỏi ngày giao.', 'Write two sentences: ask for a sample and a delivery date.'), model: [
+      phrase('请/qǐng 先/xiān 发/fā 样品/yàngpǐn 。', 'Xin gửi hàng mẫu trước.', 'Please send a sample first.'),
+      phrase('什么/shénme 时候/shíhou 可以/kěyǐ 交货/jiāohuò ？', 'Khi nào có thể giao hàng?', 'When can you deliver?')] },
+  },
+  {
+    id: 'trade', scenario: 'price-negotiation',
+    title: bi('Thương mại quốc tế', 'Commercial & International Trade'), titleZh: { text: '国际贸易', reading: 'guójì màoyì' },
+    goal: bi('Hỏi giá, trả giá, đặt hàng và nói về vận chuyển.', 'Ask for a quote, bargain, order and discuss shipping.'),
+    words: words('trade', [
+      ['价格/jiàgé', 'giá cả', 'price', 'n', 1, ['这个/zhège 价格/jiàgé 太/tài 高/gāo 了/le 。', 'Giá này cao quá.', 'This price is too high.']],
+      ['报价/bàojià', 'báo giá', 'quotation; to quote', 'n/v', 2, ['请/qǐng 给/gěi 我们/wǒmen 报价/bàojià 。', 'Xin báo giá cho chúng tôi.', 'Please give us a quotation.']],
+      ['便宜/piányi', 'rẻ', 'cheap', 'adj', 1, ['可以/kěyǐ 便宜/piányi 一点儿/yìdiǎnr 吗/ma ？', 'Có thể rẻ hơn một chút không?', 'Could it be a little cheaper?']],
+      ['订单/dìngdān', 'đơn hàng', 'order', 'n', 2, ['我们/wǒmen 有/yǒu 一/yí 个/ge 大/dà 订单/dìngdān 。', 'Chúng tôi có một đơn hàng lớn.', 'We have a large order.']],
+      ['数量/shùliàng', 'số lượng', 'quantity', 'n', 2, ['请/qǐng 确认/quèrèn 数量/shùliàng 。', 'Xin xác nhận số lượng.', 'Please confirm the quantity.']],
+      ['合同/hétong', 'hợp đồng', 'contract', 'n', 2, ['我们/wǒmen 今天/jīntiān 签/qiān 合同/hétong 。', 'Hôm nay chúng ta ký hợp đồng.', 'We sign the contract today.']],
+      ['付款/fùkuǎn', 'thanh toán', 'to pay; payment', 'v/n', 2, ['付款/fùkuǎn 条件/tiáojiàn 是/shì 什么/shénme ？', 'Điều kiện thanh toán là gì?', 'What are the payment terms?']],
+      ['定金/dìngjīn', 'tiền đặt cọc', 'deposit', 'n', 3, ['定金/dìngjīn 是/shì 百分之三十/bǎi_fēn_zhī_sānshí 。', 'Tiền đặt cọc là 30%.', 'The deposit is 30%.']],
+      ['发货/fāhuò', 'xuất hàng, gửi hàng', 'to ship goods', 'v', 2, ['我们/wǒmen 星期一/xīngqīyī 发货/fāhuò 。', 'Thứ Hai chúng tôi gửi hàng.', 'We ship on Monday.']],
+      ['运费/yùnfèi', 'phí vận chuyển', 'freight cost', 'n', 2, ['价格/jiàgé 包括/bāokuò 运费/yùnfèi 吗/ma ？', 'Giá có gồm phí vận chuyển không?', 'Does the price include freight?']],
+      ['出口/chūkǒu', 'xuất khẩu; lối ra', 'export; exit', 'v/n', 2, ['我们/wǒmen 的/de 产品/chǎnpǐn 出口/chūkǒu 美国/Měiguó 。', 'Sản phẩm của chúng tôi xuất khẩu sang Mỹ.', 'Our products are exported to the US.']],
+      ['集装箱/jízhuāngxiāng', 'công-ten-nơ', 'shipping container', 'n', 3, ['一/yí 个/ge 集装箱/jízhuāngxiāng 可以/kěyǐ 装/zhuāng 多少/duōshao ？', 'Một công-ten-nơ chứa được bao nhiêu?', 'How much fits in one container?']],
+    ]),
+    dialogue: [
+      line('阮/Ruǎn', '这/zhè 把/bǎ 椅子/yǐzi 多少/duōshao 钱/qián ？', 'Cái ghế này bao nhiêu tiền?', 'How much is this chair?'),
+      line('张小姐/Zhāng_xiǎojiě', '一/yì 把/bǎ 两百/liǎngbǎi 块/kuài 。', 'Một cái 200 tệ.', '200 yuan each.'),
+      line('阮/Ruǎn', '太/tài 贵/guì 了/le ， 可以/kěyǐ 便宜/piányi 一点儿/yìdiǎnr 吗/ma ？', 'Đắt quá, có thể rẻ hơn một chút không?', 'That is too expensive. Could it be a little cheaper?'),
+      line('张小姐/Zhāng_xiǎojiě', '您/nín 要/yào 多少/duōshao ？', 'Ông/bà cần bao nhiêu?', 'How many do you need?'),
+      line('阮/Ruǎn', '我们/wǒmen 要/yào 一千/yìqiān 把/bǎ 。', 'Chúng tôi cần 1.000 cái.', 'We need 1,000.'),
+      line('张小姐/Zhāng_xiǎojiě', '一千/yìqiān 把/bǎ ， 一百八/yìbǎi_bā 。 定金/dìngjīn 百分之三十/bǎi_fēn_zhī_sānshí 。', '1.000 cái thì 180 tệ. Đặt cọc 30%.', 'For 1,000, 180 yuan. A 30% deposit.'),
+    ],
+    reading: { title: bi('Báo giá', 'Quotation'), lines: [
+      phrase('报价单/bàojiàdān', 'Bảng báo giá', 'Quotation'),
+      phrase('产品/chǎnpǐn ： 桌子/zhuōzi 。 数量/shùliàng ： 五百/wǔbǎi 张/zhāng 。', 'Sản phẩm: bàn. Số lượng: 500 chiếc.', 'Product: tables. Quantity: 500.'),
+      phrase('价格/jiàgé ： 三百/sānbǎi 块/kuài 一/yì 张/zhāng ， 不/bù 包括/bāokuò 运费/yùnfèi 。', 'Giá: 300 tệ một chiếc, không gồm phí vận chuyển.', 'Price: 300 yuan each, freight not included.'),
+      phrase('交货期/jiāohuòqī ： 四十五/sìshíwǔ 天/tiān 。', 'Thời hạn giao: 45 ngày.', 'Lead time: 45 days.')],
+      questions: [
+        { q: bi('Giá đã gồm vận chuyển chưa?', 'Is freight included?'), options: [bi('Đã gồm', 'Yes'), bi('Chưa gồm', 'No')], answer: 1 },
+        { q: bi('Giao hàng trong bao lâu?', 'What is the lead time?'), options: [bi('15 ngày', '15 days'), bi('30 ngày', '30 days'), bi('45 ngày', '45 days')], answer: 2 }] },
+    writing: { task: bi('Viết hai câu: xin báo giá và hỏi phí vận chuyển.', 'Write two sentences: ask for a quotation and about freight.'), model: [
+      phrase('请/qǐng 给/gěi 我们/wǒmen 报价/bàojià 。', 'Xin báo giá cho chúng tôi.', 'Please give us a quotation.'),
+      phrase('价格/jiàgé 包括/bāokuò 运费/yùnfèi 吗/ma ？', 'Giá có gồm phí vận chuyển không?', 'Does the price include freight?')] },
+  },
+  {
+    id: 'coating', scenario: 'product-spec',
+    title: bi('Sơn phủ và công nghệ sản xuất', 'Coating & Manufacturing Technology'), titleZh: { text: '涂装技术', reading: 'túzhuāng jìshù' },
+    goal: bi('Nắm từ chuyên ngành về sơn tĩnh điện, tiền xử lý và lò sấy.', 'Know the terms for powder coating, pretreatment and curing.'),
+    words: words('coating', [
+      ['粉末喷涂/fěnmò_pēntú', 'sơn tĩnh điện (sơn bột)', 'powder coating', 'n', 3, ['这个/zhège 产品/chǎnpǐn 用/yòng 粉末喷涂/fěnmò_pēntú 。', 'Sản phẩm này dùng sơn tĩnh điện.', 'This product is powder coated.']],
+      ['静电喷涂/jìngdiàn_pēntú', 'phun sơn tĩnh điện', 'electrostatic spraying', 'n', 3, ['静电喷涂/jìngdiàn_pēntú 的/de 效果/xiàoguǒ 很/hěn 好/hǎo 。', 'Hiệu quả phun tĩnh điện rất tốt.', 'Electrostatic spraying gives good results.']],
+      ['表面处理/biǎomiàn_chǔlǐ', 'xử lý bề mặt', 'surface treatment', 'n', 3, ['表面处理/biǎomiàn_chǔlǐ 很/hěn 重要/zhòngyào 。', 'Xử lý bề mặt rất quan trọng.', 'Surface treatment is important.']],
+      ['前处理/qiánchǔlǐ', 'tiền xử lý', 'pretreatment', 'n', 3, ['喷涂/pēntú 以前/yǐqián 要/yào 做/zuò 前处理/qiánchǔlǐ 。', 'Trước khi sơn phải tiền xử lý.', 'Pretreatment is needed before coating.']],
+      ['喷漆/pēnqī', 'phun sơn', 'spray painting', 'v/n', 2, ['工人/gōngrén 在/zài 喷漆/pēnqī 。', 'Công nhân đang phun sơn.', 'The workers are spray painting.']],
+      ['电泳/diànyǒng', 'sơn điện ly (ED, CED)', 'electrodeposition coating (ED/CED)', 'n', 3, ['这/zhè 条/tiáo 电泳/diànyǒng 线/xiàn 是/shì 新/xīn 的/de 。', 'Chuyền sơn điện ly này là mới.', 'This electrodeposition line is new.']],
+      ['固化炉/gùhuàlú', 'lò sấy đóng rắn', 'curing oven', 'n', 3, ['固化炉/gùhuàlú 的/de 温度/wēndù 是/shì 多少/duōshao ？', 'Nhiệt độ lò sấy là bao nhiêu?', 'What is the oven temperature?']],
+      ['温度/wēndù', 'nhiệt độ', 'temperature', 'n', 2, ['温度/wēndù 太/tài 低/dī 了/le 。', 'Nhiệt độ thấp quá.', 'The temperature is too low.']],
+      ['涂层/túcéng', 'lớp phủ', 'coating layer', 'n', 3, ['涂层/túcéng 不/bù 均匀/jūnyún 。', 'Lớp phủ không đều.', 'The coating is uneven.']],
+      ['厚度/hòudù', 'độ dày', 'thickness', 'n', 2, ['请/qǐng 测/cè 一下/yíxià 涂层/túcéng 厚度/hòudù 。', 'Xin đo độ dày lớp phủ.', 'Please measure the coating thickness.']],
+      ['附着力/fùzhuólì', 'độ bám dính', 'adhesion', 'n', 3, ['附着力/fùzhuólì 测试/cèshì 合格/hégé 。', 'Thử độ bám dính đạt.', 'The adhesion test passed.']],
+      ['颜色/yánsè', 'màu sắc', 'colour', 'n', 1, ['颜色/yánsè 跟/gēn 样品/yàngpǐn 不/bù 一样/yíyàng 。', 'Màu không giống hàng mẫu.', 'The colour differs from the sample.']],
+    ]),
+    dialogue: [
+      line('阮/Ruǎn', '这个/zhège 产品/chǎnpǐn 用/yòng 什么/shénme 工艺/gōngyì ？', 'Sản phẩm này dùng công nghệ gì?', 'What process does this product use?'),
+      line('工程师/gōngchéngshī', '先/xiān 做/zuò 前处理/qiánchǔlǐ ， 再/zài 做/zuò 粉末喷涂/fěnmò_pēntú 。', 'Tiền xử lý trước, rồi sơn tĩnh điện.', 'Pretreatment first, then powder coating.'),
+      line('阮/Ruǎn', '固化炉/gùhuàlú 的/de 温度/wēndù 是/shì 多少/duōshao ？', 'Nhiệt độ lò sấy là bao nhiêu?', 'What is the oven temperature?'),
+      line('工程师/gōngchéngshī', '要/yào 看/kàn 粉末/fěnmò 的/de 技术/jìshù 要求/yāoqiú 。', 'Phải xem yêu cầu kỹ thuật của bột sơn.', 'It depends on the powder’s technical requirements.'),
+      line('阮/Ruǎn', '涂层/túcéng 厚度/hòudù 检查/jiǎnchá 了/le 吗/ma ？', 'Đã kiểm độ dày lớp phủ chưa?', 'Has the coating thickness been checked?'),
+      line('工程师/gōngchéngshī', '检查/jiǎnchá 了/le ， 都/dōu 合格/hégé 。', 'Kiểm rồi, đều đạt.', 'Yes, it all passes.'),
+    ],
+    reading: { title: bi('Yêu cầu kỹ thuật', 'Technical requirements'), lines: [
+      phrase('产品/chǎnpǐn ： 铁/tiě 椅子/yǐzi 。 颜色/yánsè ： 黑色/hēisè 。', 'Sản phẩm: ghế sắt. Màu: đen.', 'Product: iron chair. Colour: black.'),
+      phrase('工艺/gōngyì ： 前处理/qiánchǔlǐ 和/hé 粉末喷涂/fěnmò_pēntú 。', 'Công nghệ: tiền xử lý và sơn tĩnh điện.', 'Process: pretreatment and powder coating.'),
+      phrase('测试/cèshì ： 厚度/hòudù 和/hé 附着力/fùzhuólì 。', 'Thử nghiệm: độ dày và độ bám dính.', 'Tests: thickness and adhesion.')],
+      questions: [
+        { q: bi('Phải thử những gì?', 'What must be tested?'), options: [bi('Độ dày và độ bám dính', 'Thickness and adhesion'), bi('Nhiệt độ và màu', 'Temperature and colour'), bi('Khối lượng', 'Weight')], answer: 0 },
+        { q: bi('Ghế màu gì?', 'What colour is the chair?'), options: [bi('Trắng', 'White'), bi('Đen', 'Black'), bi('Xanh', 'Green')], answer: 1 }] },
+    writing: { task: bi('Viết hai câu: báo màu sai và yêu cầu đo độ dày.', 'Write two sentences: report a colour difference and ask for a thickness check.'), model: [
+      phrase('颜色/yánsè 跟/gēn 样品/yàngpǐn 不/bù 一样/yíyàng 。', 'Màu không giống hàng mẫu.', 'The colour differs from the sample.'),
+      phrase('请/qǐng 测/cè 一下/yíxià 涂层/túcéng 厚度/hòudù 。', 'Xin đo độ dày lớp phủ.', 'Please measure the coating thickness.')] },
+  },
+];

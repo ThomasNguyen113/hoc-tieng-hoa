@@ -1,0 +1,705 @@
+{
+ "id": "zh-06",
+ "title": "Gia đình tôi",
+ "titleEn": "My family",
+ "names": [
+  "小明",
+  "安娜",
+  "小红"
+ ],
+ "vocab": [
+  {
+   "id": "zh-jia",
+   "text": "家",
+   "reading": "jiā",
+   "vi": "nhà, gia đình",
+   "en": "home, family",
+   "note": "Hán Việt: gia."
+  },
+  {
+   "id": "zh-you",
+   "text": "有",
+   "reading": "yǒu",
+   "vi": "có",
+   "en": "to have",
+   "note": "Hán Việt: hữu."
+  },
+  {
+   "id": "zh-meiyou",
+   "text": "没有",
+   "reading": "méiyǒu",
+   "vi": "không có",
+   "en": "to not have",
+   "note": "Không nói 不有. Phủ định của 有 luôn là 没有."
+  },
+  {
+   "id": "zh-ji-6",
+   "text": "几",
+   "reading": "jǐ",
+   "vi": "mấy",
+   "en": "how many (few)",
+   "note": "Hán Việt: kỷ. Dùng khi đoán số dưới mười."
+  },
+  {
+   "id": "zh-kou",
+   "text": "口",
+   "reading": "kǒu",
+   "vi": "miệng; từ đếm người trong nhà",
+   "en": "mouth; counter for family members",
+   "note": "Hán Việt: khẩu, như “nhân khẩu”."
+  },
+  {
+   "id": "zh-ge",
+   "text": "个",
+   "reading": "gè",
+   "vi": "cái, người (từ đếm)",
+   "en": "general counter",
+   "note": "Hán Việt: cá. Trong câu thường đọc nhẹ: ge."
+  },
+  {
+   "id": "zh-liang",
+   "text": "两",
+   "reading": "liǎng",
+   "vi": "hai (khi đếm)",
+   "en": "two (when counting)",
+   "note": "Hán Việt: lưỡng. Trước từ đếm dùng 两, không dùng 二."
+  },
+  {
+   "id": "zh-baba",
+   "text": "爸爸",
+   "reading": "bàba",
+   "vi": "bố",
+   "en": "father",
+   "note": "Chữ sau đọc nhẹ."
+  },
+  {
+   "id": "zh-mama",
+   "text": "妈妈",
+   "reading": "māma",
+   "vi": "mẹ",
+   "en": "mother",
+   "note": "Chữ sau đọc nhẹ. Có bộ nữ 女."
+  },
+  {
+   "id": "zh-gege",
+   "text": "哥哥",
+   "reading": "gēge",
+   "vi": "anh trai",
+   "en": "older brother",
+   "note": "Hán Việt: ca ca."
+  },
+  {
+   "id": "zh-jiejie",
+   "text": "姐姐",
+   "reading": "jiějie",
+   "vi": "chị gái",
+   "en": "older sister",
+   "note": "Hán Việt: thư thư."
+  },
+  {
+   "id": "zh-didi",
+   "text": "弟弟",
+   "reading": "dìdi",
+   "vi": "em trai",
+   "en": "younger brother",
+   "note": "Hán Việt: đệ đệ."
+  },
+  {
+   "id": "zh-meimei",
+   "text": "妹妹",
+   "reading": "mèimei",
+   "vi": "em gái",
+   "en": "younger sister",
+   "note": "Hán Việt: muội muội."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Số + từ đếm + danh từ",
+   "explain": "Giống tiếng Việt “hai người chị”: 两个姐姐. 个 là từ đếm dùng được cho hầu hết mọi thứ. Chỉ khi nói tổng số người trong nhà mới dùng 口 (四口人); đếm anh chị em vẫn dùng 个.",
+   "explainEn": "Put a counter between a number and a noun. 个 works for most things, including brothers and sisters. Use 口 only for the total number of people in a household (四口人).",
+   "examples": [
+    {
+     "text": "两个姐姐",
+     "reading": "Liǎng ge jiějie",
+     "vi": "hai người chị",
+     "en": "two older sisters",
+     "tokens": [
+      {
+       "text": "两",
+       "reading": "liǎng"
+      },
+      {
+       "text": "个",
+       "reading": "ge"
+      },
+      {
+       "text": "姐姐",
+       "reading": "jiějie"
+      }
+     ]
+    },
+    {
+     "text": "四口人",
+     "reading": "Sì kǒu rén",
+     "vi": "bốn người (trong nhà)",
+     "en": "four people (in a family)",
+     "tokens": [
+      {
+       "text": "四",
+       "reading": "sì"
+      },
+      {
+       "text": "口",
+       "reading": "kǒu"
+      },
+      {
+       "text": "人",
+       "reading": "rén"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bỏ 的 với người thân",
+   "explain": "“Mẹ tôi” nói là 我妈妈, không cần 的, vì đó là người gần gũi.",
+   "explainEn": "With close family you can drop 的: 我妈妈.",
+   "examples": [
+    {
+     "text": "我妈妈",
+     "reading": "Wǒ māma",
+     "vi": "mẹ tôi",
+     "en": "my mother",
+     "tokens": [
+      {
+       "text": "我",
+       "reading": "wǒ"
+      },
+      {
+       "text": "妈妈",
+       "reading": "māma"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "text": "你家有几口人？",
+   "reading": "Nǐ jiā yǒu jǐ kǒu rén?",
+   "vi": "Nhà bạn có mấy người?",
+   "en": "How many people are in your family?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "家",
+     "reading": "jiā"
+    },
+    {
+     "text": "有",
+     "reading": "yǒu"
+    },
+    {
+     "text": "几",
+     "reading": "jǐ"
+    },
+    {
+     "text": "口",
+     "reading": "kǒu"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    }
+   ]
+  },
+  {
+   "text": "我家有四口人。",
+   "reading": "Wǒ jiā yǒu sì kǒu rén.",
+   "vi": "Nhà tôi có bốn người.",
+   "en": "There are four people in my family.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "家",
+     "reading": "jiā"
+    },
+    {
+     "text": "有",
+     "reading": "yǒu"
+    },
+    {
+     "text": "四",
+     "reading": "sì"
+    },
+    {
+     "text": "口",
+     "reading": "kǒu"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    }
+   ]
+  },
+  {
+   "text": "我有两个姐姐。",
+   "reading": "Wǒ yǒu liǎng ge jiějie.",
+   "vi": "Tôi có hai chị gái.",
+   "en": "I have two older sisters.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "有",
+     "reading": "yǒu"
+    },
+    {
+     "text": "两",
+     "reading": "liǎng"
+    },
+    {
+     "text": "个",
+     "reading": "ge"
+    },
+    {
+     "text": "姐姐",
+     "reading": "jiějie"
+    }
+   ]
+  },
+  {
+   "text": "我没有弟弟。",
+   "reading": "Wǒ méiyǒu dìdi.",
+   "vi": "Tôi không có em trai.",
+   "en": "I do not have a younger brother.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "没有",
+     "reading": "méiyǒu"
+    },
+    {
+     "text": "弟弟",
+     "reading": "dìdi"
+    }
+   ]
+  },
+  {
+   "text": "你有妹妹吗？",
+   "reading": "Nǐ yǒu mèimei ma?",
+   "vi": "Bạn có em gái không?",
+   "en": "Do you have a younger sister?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "有",
+     "reading": "yǒu"
+    },
+    {
+     "text": "妹妹",
+     "reading": "mèimei"
+    },
+    {
+     "text": "吗",
+     "reading": "ma"
+    }
+   ]
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "安娜，你家有几口人？",
+   "reading": "Ānnà, nǐ jiā yǒu jǐ kǒu rén?",
+   "vi": "Anna, nhà bạn có mấy người?",
+   "en": "Anna, how many people are in your family?",
+   "tokens": [
+    {
+     "text": "安娜",
+     "reading": "Ānnà"
+    },
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "家",
+     "reading": "jiā"
+    },
+    {
+     "text": "有",
+     "reading": "yǒu"
+    },
+    {
+     "text": "几",
+     "reading": "jǐ"
+    },
+    {
+     "text": "口",
+     "reading": "kǒu"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "五口人。你家呢？",
+   "reading": "Wǔ kǒu rén. Nǐ jiā ne?",
+   "vi": "Năm người. Còn nhà bạn?",
+   "en": "Five. And yours?",
+   "tokens": [
+    {
+     "text": "五",
+     "reading": "wǔ"
+    },
+    {
+     "text": "口",
+     "reading": "kǒu"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    },
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "家",
+     "reading": "jiā"
+    },
+    {
+     "text": "呢",
+     "reading": "ne"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "我家有三口人。",
+   "reading": "Wǒ jiā yǒu sān kǒu rén.",
+   "vi": "Nhà tôi có ba người.",
+   "en": "There are three people in my family.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "家",
+     "reading": "jiā"
+    },
+    {
+     "text": "有",
+     "reading": "yǒu"
+    },
+    {
+     "text": "三",
+     "reading": "sān"
+    },
+    {
+     "text": "口",
+     "reading": "kǒu"
+    },
+    {
+     "text": "人",
+     "reading": "rén"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "你有姐姐吗？",
+   "reading": "Nǐ yǒu jiějie ma?",
+   "vi": "Bạn có chị gái không?",
+   "en": "Do you have an older sister?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "有",
+     "reading": "yǒu"
+    },
+    {
+     "text": "姐姐",
+     "reading": "jiějie"
+    },
+    {
+     "text": "吗",
+     "reading": "ma"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "没有。我家有爸爸、妈妈、我。",
+   "reading": "Méiyǒu. Wǒ jiā yǒu bàba, māma, wǒ.",
+   "vi": "Không có. Nhà tôi có bố, mẹ và tôi.",
+   "en": "No. In my family there are my dad, my mom and me.",
+   "tokens": [
+    {
+     "text": "没有",
+     "reading": "méiyǒu"
+    },
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "家",
+     "reading": "jiā"
+    },
+    {
+     "text": "有",
+     "reading": "yǒu"
+    },
+    {
+     "text": "爸爸",
+     "reading": "bàba"
+    },
+    {
+     "text": "妈妈",
+     "reading": "māma"
+    },
+    {
+     "text": "我",
+     "reading": "wǒ"
+    }
+   ]
+  }
+ ],
+ "reading": {
+  "title": "Gia đình Anna",
+  "titleEn": "Anna’s family",
+  "lines": [
+   {
+    "text": "我叫安娜，我家有五口人。",
+    "reading": "Wǒ jiào Ānnà, wǒ jiā yǒu wǔ kǒu rén.",
+    "vi": "Tôi tên là Anna, nhà tôi có năm người.",
+    "en": "My name is Anna and there are five people in my family.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "叫",
+      "reading": "jiào"
+     },
+     {
+      "text": "安娜",
+      "reading": "Ānnà"
+     },
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "家",
+      "reading": "jiā"
+     },
+     {
+      "text": "有",
+      "reading": "yǒu"
+     },
+     {
+      "text": "五",
+      "reading": "wǔ"
+     },
+     {
+      "text": "口",
+      "reading": "kǒu"
+     },
+     {
+      "text": "人",
+      "reading": "rén"
+     }
+    ]
+   },
+   {
+    "text": "我有两个哥哥，没有妹妹。",
+    "reading": "Wǒ yǒu liǎng ge gēge, méiyǒu mèimei.",
+    "vi": "Tôi có hai anh trai, không có em gái.",
+    "en": "I have two older brothers and no younger sister.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "有",
+      "reading": "yǒu"
+     },
+     {
+      "text": "两",
+      "reading": "liǎng"
+     },
+     {
+      "text": "个",
+      "reading": "ge"
+     },
+     {
+      "text": "哥哥",
+      "reading": "gēge"
+     },
+     {
+      "text": "没有",
+      "reading": "méiyǒu"
+     },
+     {
+      "text": "妹妹",
+      "reading": "mèimei"
+     }
+    ]
+   },
+   {
+    "text": "我爸爸很忙。",
+    "reading": "Wǒ bàba hěn máng.",
+    "vi": "Bố tôi bận.",
+    "en": "My father is busy.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "爸爸",
+      "reading": "bàba"
+     },
+     {
+      "text": "很",
+      "reading": "hěn"
+     },
+     {
+      "text": "忙",
+      "reading": "máng"
+     }
+    ]
+   },
+   {
+    "text": "我妈妈会说中文。",
+    "reading": "Wǒ māma huì shuō Zhōngwén.",
+    "vi": "Mẹ tôi biết nói tiếng Hoa.",
+    "en": "My mother can speak Chinese.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "妈妈",
+      "reading": "māma"
+     },
+     {
+      "text": "会",
+      "reading": "huì"
+     },
+     {
+      "text": "说",
+      "reading": "shuō"
+     },
+     {
+      "text": "中文",
+      "reading": "Zhōngwén"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "Nhà Anna có mấy người?",
+    "questionEn": "How many people are in Anna’s family?",
+    "options": [
+     {
+      "text": "三",
+      "reading": "sān"
+     },
+     {
+      "text": "四",
+      "reading": "sì"
+     },
+     {
+      "text": "五",
+      "reading": "wǔ"
+     }
+    ],
+    "answer": 2
+   },
+   {
+    "question": "Anna có ai?",
+    "questionEn": "Who does Anna have?",
+    "options": [
+     {
+      "vi": "Hai anh trai",
+      "en": "Two older brothers"
+     },
+     {
+      "vi": "Hai em gái",
+      "en": "Two younger sisters"
+     },
+     {
+      "vi": "Một anh trai",
+      "en": "One older brother"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Ai biết nói tiếng Hoa?",
+    "questionEn": "Who can speak Chinese?",
+    "options": [
+     {
+      "text": "爸爸",
+      "reading": "bàba"
+     },
+     {
+      "text": "妈妈",
+      "reading": "māma"
+     },
+     {
+      "text": "哥哥",
+      "reading": "gēge"
+     }
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

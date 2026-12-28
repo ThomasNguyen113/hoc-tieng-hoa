@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Chinese Learning OS",
+    "slug": "chinese-learning-os",
+    "version": "2.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0E2240",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png",
+      "name": "Chinese Learning OS",
+      "lang": "vi",
+      "themeColor": "#0E2240",
+      "backgroundColor": "#F3F5F8"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-font",
+      "expo-notifications"
+    ],
+    "scheme": "learningos",
+    "experiments": {
+      "baseUrl": "/hoc-tieng-hoa",
+      "typedRoutes": false
+    }
+  }
+}
