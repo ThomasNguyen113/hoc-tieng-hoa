@@ -1,41 +1,25 @@
 <!DOCTYPE html>
 <html lang="vi">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'">
-  <meta name="theme-color" content="#4a2a8a">
-  <title>Vở học tiếng Hoa</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/icon-192.png">
-  <link rel="apple-touch-icon" href="icons/icon-180.png">
-  <link rel="stylesheet" href="styles/main.css">
-  <script type="module" src="js/main.js"></script>
-</head>
-<body>
-  <header class="top">
-    <a href="#/">Vở học tiếng Hoa</a>
-    <details>
-      <summary>Cách hiển thị / Display</summary>
-      <form id="display">
-        <label>Nghĩa / Meaning
-          <select name="meaning">
-            <option value="both">Tiếng Việt + English</option>
-            <option value="vi">Tiếng Việt</option>
-            <option value="en">English</option>
-          </select>
-        </label>
-        <label>Chữ / Script
-          <select name="script">
-            <option value="both">汉字 + pinyin</option>
-            <option value="pinyin">Pinyin</option>
-            <option value="hanzi">汉字</option>
-          </select>
-        </label>
-      </form>
-    </details>
-  </header>
-  <main></main>
-  <div id="toast" role="status" aria-live="polite"></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="description" content="Học tiếng Hoa cho người mới bắt đầu, từ phát âm đến giao tiếp công việc, kèm tiếng Anh." />
+    <meta name="theme-color" content="#0E2240" />
+    <link rel="manifest" href="/hoc-tieng-hoa/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/hoc-tieng-hoa/icons/icon-192.png" />
+    <title>Chinese Learning OS</title>
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      body { overflow: hidden; margin: 0; background: #F3F5F8; }
+      #root { display: flex; height: 100%; flex: 1; }
+      @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+    </style>
+  <meta name="theme-color" content="#0E2240">
+<link rel="icon" href="/hoc-tieng-hoa/favicon.ico"/></head>
+  <body>
+    <noscript>Ứng dụng cần JavaScript để chạy.</noscript>
+    <div id="root"></div>
+  <script src="/hoc-tieng-hoa/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/hoc-tieng-hoa/_expo/static/js/web/__common-71f6b069b36bbb1b84dd77cbb4baad65.js" defer></script><script src="/hoc-tieng-hoa/_expo/static/js/web/entry-6fb501af37e0ab944a3b51c48767c87b.js" defer></script>
 </body>
 </html>
