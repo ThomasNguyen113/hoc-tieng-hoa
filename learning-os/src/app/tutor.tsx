@@ -11,7 +11,7 @@ import { isDifficult, isForgotten } from '../core/srs';
 import type { AppState, ChatTurn, Conversation } from '../core/state';
 import type { Bi } from '../core/types';
 import type { TutorMode, TutorProfile, TutorReply } from '../../supabase/functions/_shared/contract';
-import { askTutor, currentUser, isCloudReady } from '../services/cloud';
+import { askTutor, currentUser, isTutorReady } from '../services/cloud';
 import { canRecognize, recognize } from '../services/speech';
 import { messageOf, type Heard, type Listening } from '../services/speech-types';
 import { Button, Card, Chip, IconButton, Notice, Row, Txt } from '../ui/kit';
@@ -139,15 +139,15 @@ export default function Tutor() {
   const [mode, setMode] = useState<TutorMode>('zh');
   const [isSignedIn, setSignedIn] = useState<boolean | null>(null);
   useEffect(() => { currentUser().then((user) => setSignedIn(user !== null)).catch(() => setSignedIn(false)); }, []);
-  const isReady = isCloudReady && isSignedIn === true;
+  const isReady = isTutorReady && isSignedIn === true;
   return (
     <Screen title={t('Gia sư AI', 'AI Tutor')} lead={t('Trò chuyện, sửa lỗi và đóng vai theo trình độ của bạn.', 'Talk, get corrections and role-play at your level.')}>
       {isReady ? <><Row>{MODES.map((item) => <Chip key={item.id} label={b(item.label)} on={mode === item.id} onPress={() => setMode(item.id)} />)}</Row><Chat key={mode} mode={mode} /></> : (
         <Card tone="orange">
-          <Txt w="bold">{isCloudReady ? t('Cần đăng nhập', 'Sign in needed') : t('Gia sư AI chưa được bật', 'The AI tutor is not switched on yet')}</Txt>
-          <Txt>{isCloudReady ? t('Đăng nhập trong Cài đặt để trò chuyện với gia sư.', 'Sign in under Settings to talk to the tutor.')
+          <Txt w="bold">{isTutorReady ? t('Cần đăng nhập', 'Sign in needed') : t('Gia sư AI chưa được bật', 'The AI tutor is not switched on yet')}</Txt>
+          <Txt>{isTutorReady ? t('Đăng nhập trong Cài đặt để trò chuyện với gia sư.', 'Sign in under Settings to talk to the tutor.')
             : t('Trò chuyện tự do cần một máy chủ và khóa dịch vụ AI có trả phí. Trong lúc chờ, bạn vẫn luyện nói được với các tình huống đóng vai bên dưới.', 'Free conversation needs a server and a paid AI service key. Meanwhile you can practise speaking with the role-plays below.')}</Txt>
-          {isCloudReady && <Button label={t('Mở Cài đặt', 'Open Settings')} onPress={() => router.navigate('/settings')} />}
+          {isTutorReady && <Button label={t('Mở Cài đặt', 'Open Settings')} onPress={() => router.navigate('/settings')} />}
         </Card>
       )}
       <Card>

@@ -8,7 +8,7 @@
 | Nội dung | `npm test` | Pinyin hợp lệ, cùng một chữ đọc nhất quán, đáp án tồn tại, không trùng mã |
 | Cơ sở dữ liệu | `npm test` | Chạy migration thật trên Postgres trong bộ nhớ (PGlite), thử phân quyền và hạn mức |
 | Máy chủ AI | `npm test` | Luồng gia sư với nhà cung cấp giả lập |
-| Trình duyệt | `npm run e2e` | 11 luồng của người học trong Microsoft Edge, bốn bề rộng màn hình 320, 768, 1024, 1440 |
+| Trình duyệt | `npm run e2e` | 12 luồng của người học trong Microsoft Edge, bốn bề rộng màn hình 320, 768, 1024, 1440 |
 
 ## Phép thử trình duyệt dùng thiết bị giả
 
@@ -22,6 +22,6 @@ Có 7 cảnh báo (2 mức cao) trong `css-what`, `domutils` và `minimatch`, đ
 
 - Giọng người thật trong phòng luyện thanh, tiếng ồn, các loại micro.
 - Safari và Firefox; bản cài đặt Android và iOS.
-- Supabase và nhà cung cấp AI thật; tệp `supabase/functions/tutor/index.ts` chưa từng chạy trong Deno.
+- Đăng nhập Supabase bằng tài khoản thật và nhà cung cấp AI thật; tệp `supabase/functions/tutor/index.ts` chưa từng chạy trong Deno.
 - Trình đọc màn hình với người dùng thật.
 - Một giáo viên bản ngữ đọc lại nội dung tiếng Hoa.

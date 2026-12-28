@@ -226,6 +226,32 @@ const flows = {
     check((await readFile(await calendar.path(), 'utf8')).includes('RRULE:FREQ=DAILY'), 'calendar file is wrong');
     check((await saved(page)).settings.dailyMinutes === 65, 'daily minutes not saved');
   },
+  async 'signing in joins this device with the cloud copy'() {
+    const page = await open('/settings', { state: { steps: { f01: { check: pass() } } } });
+    if (await page.getByText(/^Chưa bật\. Tiến độ/).count()) { process.stdout.write('      (built without a server: skipped)\n'); return; }
+    // The server is played by the test: no account and no data of a real person are used.
+    const token = ['{"alg":"HS256"}', JSON.stringify({ sub: 'u1', exp: 4_000_000_000 }), 'x'].map((part) => Buffer.from(part).toString('base64url')).join('.');
+    const headers = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' };
+    let sent = null;
+    await page.context().route('https://*.supabase.co/**', (route) => {
+      const request = route.request();
+      const path = new URL(request.url()).pathname;
+      if (request.method() === 'OPTIONS') return route.fulfill({ status: 200, headers });
+      if (path.endsWith('/token')) return route.fulfill({ headers, json: { access_token: token, refresh_token: 'r', token_type: 'bearer', expires_in: 3600, expires_at: 4_000_000_000, user: { id: 'u1', email: 'learner@example.test', aud: 'authenticated', app_metadata: {}, user_metadata: {}, created_at: '' } } });
+      if (path.endsWith('/learner_states')) return route.fulfill({ headers, json: [{ state: { version: 2, steps: { f02: { check: pass() } } }, revision: 3 }] });
+      if (path.endsWith('/save_learner_state')) { sent = request.postDataJSON(); return route.fulfill({ headers, json: true }); }
+      return route.fulfill({ status: 200, headers, json: {} });
+    });
+    await page.getByLabel('Email').fill('learner@example.test');
+    await page.getByLabel('Mật khẩu').fill('made-up');
+    await button(page, 'Đăng nhập').click();
+    await button(page, 'Đồng bộ ngay').click();
+    await page.getByText('Đã đồng bộ.').waitFor();
+    check(sent.expected_revision === 3 && sent.new_state.steps.f01 && sent.new_state.steps.f02, 'the cloud did not receive both');
+    check((await saved(page)).steps.f02, 'this device did not receive the cloud copy');
+    await page.goto(`${BASE}/tutor`);
+    await page.getByText('Gia sư AI chưa được bật').waitFor();
+  },
   async 'progress of the first version is carried over and kept'() {
     const legacy = { version: 1, courses: { zh: { lessons: { 'zh-01': { vocab: 100, grammar: 90 } }, cards: {}, days: [] } } };
     const page = await open('/chinese', { legacy });

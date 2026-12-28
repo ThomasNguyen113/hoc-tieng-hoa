@@ -12,8 +12,8 @@ Cập nhật 2026-12-28, phiên bản 2.0.0.
 | Ứng dụng web cài được, học ngoại tuyến | Đã thử |
 | Chuyển tiến độ từ ứng dụng cũ | Đã thử |
 | Cài đặt (60 phút, tỉ lệ 70/30, ngôn ngữ giải thích, sáu kiểu hiển thị) | Đã thử |
-| Cơ sở dữ liệu với phân quyền theo dòng | Đã thử trong Postgres cục bộ; Cần tài khoản ngoài để chạy thật |
-| Đăng nhập và đồng bộ nhiều máy | Cần tài khoản ngoài; mã màn hình đăng nhập chưa chạy với máy chủ thật |
+| Cơ sở dữ liệu với phân quyền theo dòng | Đã thử trong Postgres cục bộ và trên dự án Supabase thật |
+| Đăng nhập và đồng bộ nhiều máy | Làm một phần: đã nối với dự án thật; luồng đăng nhập và đồng bộ đã thử với máy chủ giả lập, chưa thử bằng tài khoản thật |
 | Bản cài đặt Android và iOS | Chưa làm (mã dùng chung, chưa dựng, chưa thử) |
 
 ## 2. Tiếng Hoa
@@ -67,11 +67,11 @@ Cập nhật 2026-12-28, phiên bản 2.0.0.
 
 ## 8. Chất lượng
 
-160 phép thử đơn vị và cơ sở dữ liệu, 11 luồng người học trong trình duyệt. Mã đã qua một lượt soát lỗi và một lượt soát bảo mật; những điểm đã xác nhận được sửa, trừ rủi ro các trang GitHub Pages cùng tài khoản dùng chung bộ nhớ trình duyệt.
+160 phép thử đơn vị và cơ sở dữ liệu, 12 luồng người học trong trình duyệt. Mã đã qua một lượt soát lỗi và một lượt soát bảo mật; những điểm đã xác nhận được sửa, trừ rủi ro các trang GitHub Pages cùng tài khoản dùng chung bộ nhớ trình duyệt.
 
 ## Việc tiếp theo
 
 1. Người học dùng thử phòng luyện thanh bằng giọng thật; chỉnh ngưỡng theo kết quả.
 2. Viết nốt HSK 1 (khoảng 170 từ), nhờ giáo viên bản ngữ đọc lại.
-3. Bật đồng bộ và gia sư AI khi chủ ứng dụng tạo tài khoản.
+3. Thử đồng bộ bằng tài khoản thật; bật gia sư AI khi có khóa dịch vụ.
 4. HSK 2, rồi bản cài đặt Android.

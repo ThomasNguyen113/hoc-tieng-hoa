@@ -8,16 +8,23 @@
 
 Giữ nguyên địa chỉ web khi cập nhật: tiến độ của người học gắn với địa chỉ này.
 
-## Supabase (tùy chọn: đồng bộ và gia sư AI)
+## Supabase
 
-Cần chủ ứng dụng tự tạo tài khoản và khóa. Chưa có bước nào dưới đây được chạy trên máy chủ thật.
+Dự án `chinese-learning-os` (Singapore, gói miễn phí) đã được tạo ngày 2026-12-28 và đã chạy ba tệp trong `supabase/migrations`.
 
-1. Tạo một dự án Supabase riêng cho ứng dụng.
-2. Chạy lần lượt ba tệp trong `supabase/migrations` (`supabase db push`).
-3. Tạo tài khoản của người học, rồi **tắt đăng ký mới** trong phần Authentication để người lạ không dùng được gia sư AI.
-4. Đặt các biến trong `supabase/functions/.env.example` ở mục Edge Functions > Secrets, sau đó `supabase functions deploy tutor`.
-5. Chép `.env.example` thành `.env`, điền địa chỉ dự án và khóa công khai (publishable), rồi xuất lại bản web.
-6. Lấy mã người dùng ở Authentication > Users, điền vào `ALLOWED_USER_IDS`. Gia sư AI từ chối mọi tài khoản không có trong danh sách này.
+### Đồng bộ
+
+1. **Tắt đăng ký mới** ở Authentication > Sign In / Providers.
+2. Tạo tài khoản người học ở Authentication > Users > Add user, chọn tự xác nhận email. Ứng dụng đăng nhập bằng email và mật khẩu, không gửi email nào, vì dịch vụ email có sẵn của Supabase chỉ dành để thử.
+3. Chép `.env.example` thành `.env`, điền địa chỉ dự án và khóa công khai (publishable), rồi xuất lại bản web.
+
+Gói miễn phí tạm dừng dự án khi lâu không dùng. Khi đó ứng dụng vẫn học được bình thường, chỉ không đồng bộ được cho đến khi mở lại dự án trong trang quản lý.
+
+### Gia sư AI (chưa bật)
+
+1. Đặt các biến trong `supabase/functions/.env.example` ở Edge Functions > Secrets. `ALLOWED_USER_IDS` lấy ở Authentication > Users; gia sư từ chối mọi tài khoản không có trong danh sách.
+2. `supabase functions deploy tutor`.
+3. Đặt `EXPO_PUBLIC_TUTOR=on` trong `.env` rồi xuất lại bản web.
 
 Bước xuất web tự ghi đúng địa chỉ máy chủ vào Content Security Policy.
 

@@ -9,6 +9,8 @@ const url = process.env.EXPO_PUBLIC_SUPABASE_URL;
 const key = process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
 export const isCloudReady = Boolean(url && key);
+/** The tutor also needs its server function and a paid AI key, so it is switched on separately. */
+export const isTutorReady = isCloudReady && process.env.EXPO_PUBLIC_TUTOR === 'on';
 let client: Promise<SupabaseClient> | null = null;
 
 /** The library is loaded only when the cloud is configured and used, which keeps the first page light. */
@@ -23,13 +25,10 @@ function need(): Promise<SupabaseClient> {
   return client;
 }
 
-export async function sendCode(email: string): Promise<void> {
-  const { error } = await (await need()).auth.signInWithOtp({ email, options: { shouldCreateUser: false } });
-  if (error) throw error;
-}
-export async function confirmCode(email: string, token: string): Promise<void> {
-  const { error } = await (await need()).auth.verifyOtp({ email, token, type: 'email' });
-  if (error) throw error;
+/** Accounts are created by the owner in the Supabase dashboard; the app cannot create one. */
+export async function signIn(email: string, password: string): Promise<void> {
+  const { error } = await (await need()).auth.signInWithPassword({ email, password });
+  if (error) throw error.code === 'invalid_credentials' ? new Error('wrong-password') : error;
 }
 export const signOut = async (): Promise<void> => { await (await need()).auth.signOut(); };
 export async function currentUser(): Promise<{ id: string; email: string } | null> {
