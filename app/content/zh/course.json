@@ -1,0 +1,174 @@
+{
+ "id": "zh",
+ "name": "Tiếng Hoa",
+ "speechLang": "zh-CN",
+ "stages": [
+  {
+   "title": "Chặng 1: Bắt đầu từ số 0",
+   "titleEn": "Stage 1: Starting from zero",
+   "goal": "Đọc được pinyin, nghe ra bốn thanh, chào hỏi và tự giới thiệu.",
+   "goalEn": "Read pinyin, hear the four tones, greet people and introduce yourself.",
+   "lessons": [
+    {
+     "id": "zh-01",
+     "title": "Xin chào, tôi tên là…",
+     "titleEn": "Hello, my name is…",
+     "goal": "Chào hỏi, nói tên và làm quen bốn thanh",
+     "goalEn": "Greet people, say your name, meet the four tones",
+     "file": "zh-01.json"
+    },
+    {
+     "id": "zh-02",
+     "title": "Bạn khỏe không?",
+     "titleEn": "How are you?",
+     "goal": "Hỏi thăm với 吗, trả lời với 很 và 不",
+     "goalEn": "Ask with 吗, answer with 很 and 不",
+     "file": "zh-02.json"
+    },
+    {
+     "id": "zh-03",
+     "title": "Pinyin: những âm dễ nhầm",
+     "titleEn": "Pinyin: sounds that trip you up",
+     "goal": "Phân biệt zh/z, ch/c, sh/s, j/q/x qua chuyện ăn uống",
+     "goalEn": "Tell zh/z, ch/c, sh/s, j/q/x apart while talking about food",
+     "file": "zh-03.json"
+    },
+    {
+     "id": "zh-04",
+     "title": "Số đếm và số điện thoại",
+     "titleEn": "Numbers and phone numbers",
+     "goal": "Nghe, nói số từ 0 đến 99 và số điện thoại",
+     "goalEn": "Hear and say 0 to 99 and phone numbers",
+     "file": "zh-04.json"
+    },
+    {
+     "id": "zh-05",
+     "title": "Tôi là người Việt Nam",
+     "titleEn": "I am Vietnamese",
+     "goal": "Nói quốc tịch và ngôn ngữ mình biết",
+     "goalEn": "Say your nationality and the languages you speak",
+     "file": "zh-05.json"
+    },
+    {
+     "id": "zh-06",
+     "title": "Gia đình tôi",
+     "titleEn": "My family",
+     "goal": "Giới thiệu người thân với 有 và 没有",
+     "goalEn": "Introduce your family with 有 and 没有",
+     "file": "zh-06.json"
+    },
+    {
+     "id": "zh-07",
+     "title": "Nghề nghiệp",
+     "titleEn": "Jobs",
+     "goal": "Hỏi và nói mình làm gì, ở đâu",
+     "goalEn": "Ask and say what you do and where",
+     "file": "zh-07.json"
+    },
+    {
+     "id": "zh-08",
+     "title": "Ôn tập: tự giới thiệu một phút",
+     "titleEn": "Review: introduce yourself",
+     "goal": "Ghép cả chặng 1 thành một bài tự giới thiệu trọn vẹn",
+     "goalEn": "Put stage 1 together in a full self-introduction",
+     "file": "zh-08.json"
+    }
+   ]
+  },
+  {
+   "title": "Chặng 2: Một ngày đi làm (HSK 1)",
+   "titleEn": "Stage 2: A day at work (HSK 1)",
+   "goal": "Nói chuyện hằng ngày và những câu ngắn nhất ở công ty.",
+   "goalEn": "Everyday talk and the shortest useful sentences at work.",
+   "lessons": [
+    {
+     "id": "zh-09",
+     "title": "Mấy giờ rồi?",
+     "titleEn": "What time is it?",
+     "goal": "Hỏi giờ, hẹn giờ họp",
+     "goalEn": "Tell time, set a meeting time"
+    },
+    {
+     "id": "zh-10",
+     "title": "Thứ, ngày, tháng",
+     "titleEn": "Days and dates",
+     "goal": "Nói ngày giao hàng",
+     "goalEn": "Say a delivery date"
+    },
+    {
+     "id": "zh-11",
+     "title": "Gọi món, đi ăn với đồng nghiệp",
+     "titleEn": "Eating with colleagues",
+     "goal": "Mời, gọi món, trả tiền",
+     "goalEn": "Invite, order and pay"
+    },
+    {
+     "id": "zh-12",
+     "title": "Bao nhiêu tiền?",
+     "titleEn": "How much is it?",
+     "goal": "Hỏi giá, số lượng",
+     "goalEn": "Ask price and quantity"
+    },
+    {
+     "id": "zh-13",
+     "title": "Ở đâu? Đi thế nào?",
+     "titleEn": "Where is it?",
+     "goal": "Hỏi đường, chỉ chỗ trong nhà máy",
+     "goalEn": "Ask the way, point out places in a factory"
+    },
+    {
+     "id": "zh-14",
+     "title": "Gọi điện và nhắn tin",
+     "titleEn": "Calls and messages",
+     "goal": "Nghe máy, hẹn gọi lại",
+     "goalEn": "Answer, offer to call back"
+    },
+    {
+     "id": "zh-15",
+     "title": "Nhờ giúp và nhờ nói lại",
+     "titleEn": "Asking for help",
+     "goal": "Xử lý khi nghe không hiểu",
+     "goalEn": "Cope when you do not understand"
+    },
+    {
+     "id": "zh-16",
+     "title": "Ôn tập: đón khách tới công ty",
+     "titleEn": "Review: welcoming a visitor",
+     "goal": "Chào, mời nước, giới thiệu công ty",
+     "goalEn": "Greet, offer a drink, introduce the company"
+    }
+   ]
+  },
+  {
+   "title": "Chặng 3: Làm việc với nhà máy và khách hàng (HSK 2)",
+   "titleEn": "Stage 3: Working with factories and customers (HSK 2)",
+   "goal": "Trao đổi về đơn hàng, tiến độ, chất lượng, mua hàng và giao hàng.",
+   "goalEn": "Discuss orders, schedules, quality, purchasing and shipping.",
+   "lessons": []
+  },
+  {
+   "title": "Chặng 4: Tự tin điều phối công việc (HSK 3)",
+   "titleEn": "Stage 4: Coordinating with confidence (HSK 3)",
+   "goal": "Họp, báo cáo vấn đề, thương lượng, viết tin nhắn và email ngắn.",
+   "goalEn": "Hold meetings, report problems, negotiate, write short messages and emails.",
+   "lessons": []
+  }
+ ],
+ "dailyPlan": [
+  {
+   "minutes": 10,
+   "vi": "Ôn từ cũ",
+   "en": "Review old words"
+  },
+  {
+   "minutes": 35,
+   "vi": "Ngày lẻ: từ mới, ghép câu, nghe. Ngày chẵn: nói, đọc, viết",
+   "en": "Odd days: words, sentences, listening. Even days: speaking, reading, writing"
+  },
+  {
+   "minutes": 15,
+   "vi": "Nói lại hội thoại, tự thay tên và thông tin của mình",
+   "en": "Repeat the dialogue with your own name and details"
+  }
+ ]
+}

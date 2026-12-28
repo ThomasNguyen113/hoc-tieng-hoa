@@ -1,0 +1,653 @@
+{
+ "id": "zh-07",
+ "title": "Nghề nghiệp",
+ "titleEn": "Jobs",
+ "names": [
+  "小明",
+  "安娜",
+  "小红"
+ ],
+ "vocab": [
+  {
+   "id": "zh-zuo",
+   "text": "做",
+   "reading": "zuò",
+   "vi": "làm",
+   "en": "to do, to make",
+   "note": "Hán Việt: tố."
+  },
+  {
+   "id": "zh-shenme",
+   "text": "什么",
+   "reading": "shénme",
+   "vi": "gì, cái gì",
+   "en": "what",
+   "note": "Hán Việt: thập ma. Chữ sau đọc nhẹ."
+  },
+  {
+   "id": "zh-gongzuo",
+   "text": "工作",
+   "reading": "gōngzuò",
+   "vi": "công việc; làm việc",
+   "en": "job; to work",
+   "note": "Hán Việt: công tác."
+  },
+  {
+   "id": "zh-zai",
+   "text": "在",
+   "reading": "zài",
+   "vi": "ở, tại",
+   "en": "at, in",
+   "note": "Hán Việt: tại."
+  },
+  {
+   "id": "zh-gongsi",
+   "text": "公司",
+   "reading": "gōngsī",
+   "vi": "công ty",
+   "en": "company",
+   "note": "Hán Việt: công ty."
+  },
+  {
+   "id": "zh-gongchang",
+   "text": "工厂",
+   "reading": "gōngchǎng",
+   "vi": "nhà máy",
+   "en": "factory",
+   "note": "Hán Việt: công xưởng."
+  },
+  {
+   "id": "zh-xuexiao",
+   "text": "学校",
+   "reading": "xuéxiào",
+   "vi": "trường học",
+   "en": "school",
+   "note": "Hán Việt: học hiệu."
+  },
+  {
+   "id": "zh-laoshi",
+   "text": "老师",
+   "reading": "lǎoshī",
+   "vi": "giáo viên",
+   "en": "teacher",
+   "note": "Hán Việt: lão sư."
+  },
+  {
+   "id": "zh-xuesheng",
+   "text": "学生",
+   "reading": "xuésheng",
+   "vi": "học sinh, sinh viên",
+   "en": "student",
+   "note": "Hán Việt: học sinh. Chữ sau đọc nhẹ."
+  },
+  {
+   "id": "zh-yisheng",
+   "text": "医生",
+   "reading": "yīshēng",
+   "vi": "bác sĩ",
+   "en": "doctor",
+   "note": "Hán Việt: y sinh."
+  },
+  {
+   "id": "zh-gongren",
+   "text": "工人",
+   "reading": "gōngrén",
+   "vi": "công nhân",
+   "en": "worker",
+   "note": "Hán Việt: công nhân."
+  },
+  {
+   "id": "zh-jingli",
+   "text": "经理",
+   "reading": "jīnglǐ",
+   "vi": "giám đốc, quản lý",
+   "en": "manager",
+   "note": "Hán Việt: kinh lý."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "什么 đứng đúng chỗ của câu trả lời",
+   "explain": "Giống tiếng Việt: “bạn làm việc gì”. Từ hỏi không nhảy lên đầu câu, và đã có 什么 thì không thêm 吗.",
+   "explainEn": "Question words stay where the answer would go. Do not add 吗.",
+   "examples": [
+    {
+     "text": "你做什么工作？",
+     "reading": "Nǐ zuò shénme gōngzuò?",
+     "vi": "Bạn làm công việc gì?",
+     "en": "What is your job?",
+     "tokens": [
+      {
+       "text": "你",
+       "reading": "nǐ"
+      },
+      {
+       "text": "做",
+       "reading": "zuò"
+      },
+      {
+       "text": "什么",
+       "reading": "shénme"
+      },
+      {
+       "text": "工作",
+       "reading": "gōngzuò"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nơi chốn đứng trước hành động",
+   "explain": "Khác tiếng Việt: “tôi làm việc ở công ty” phải nói là 我在公司工作, tức “tôi – ở công ty – làm việc”.",
+   "explainEn": "The place comes before the verb: I at company work.",
+   "examples": [
+    {
+     "text": "我在公司工作。",
+     "reading": "Wǒ zài gōngsī gōngzuò.",
+     "vi": "Tôi làm việc ở công ty.",
+     "en": "I work at a company.",
+     "tokens": [
+      {
+       "text": "我",
+       "reading": "wǒ"
+      },
+      {
+       "text": "在",
+       "reading": "zài"
+      },
+      {
+       "text": "公司",
+       "reading": "gōngsī"
+      },
+      {
+       "text": "工作",
+       "reading": "gōngzuò"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "text": "你做什么工作？",
+   "reading": "Nǐ zuò shénme gōngzuò?",
+   "vi": "Bạn làm công việc gì?",
+   "en": "What is your job?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "做",
+     "reading": "zuò"
+    },
+    {
+     "text": "什么",
+     "reading": "shénme"
+    },
+    {
+     "text": "工作",
+     "reading": "gōngzuò"
+    }
+   ]
+  },
+  {
+   "text": "我在工厂工作。",
+   "reading": "Wǒ zài gōngchǎng gōngzuò.",
+   "vi": "Tôi làm việc ở nhà máy.",
+   "en": "I work at a factory.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "在",
+     "reading": "zài"
+    },
+    {
+     "text": "工厂",
+     "reading": "gōngchǎng"
+    },
+    {
+     "text": "工作",
+     "reading": "gōngzuò"
+    }
+   ]
+  },
+  {
+   "text": "她是老师。",
+   "reading": "Tā shì lǎoshī.",
+   "vi": "Cô ấy là giáo viên.",
+   "en": "She is a teacher.",
+   "tokens": [
+    {
+     "text": "她",
+     "reading": "tā"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "老师",
+     "reading": "lǎoshī"
+    }
+   ]
+  },
+  {
+   "text": "他不是学生，他是医生。",
+   "reading": "Tā bú shì xuésheng, tā shì yīshēng.",
+   "vi": "Anh ấy không phải sinh viên, anh ấy là bác sĩ.",
+   "en": "He is not a student, he is a doctor.",
+   "tokens": [
+    {
+     "text": "他",
+     "reading": "tā"
+    },
+    {
+     "text": "不",
+     "reading": "bú"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "学生",
+     "reading": "xuésheng"
+    },
+    {
+     "text": "他",
+     "reading": "tā"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "医生",
+     "reading": "yīshēng"
+    }
+   ]
+  },
+  {
+   "text": "你在学校工作吗？",
+   "reading": "Nǐ zài xuéxiào gōngzuò ma?",
+   "vi": "Bạn làm việc ở trường học phải không?",
+   "en": "Do you work at a school?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "在",
+     "reading": "zài"
+    },
+    {
+     "text": "学校",
+     "reading": "xuéxiào"
+    },
+    {
+     "text": "工作",
+     "reading": "gōngzuò"
+    },
+    {
+     "text": "吗",
+     "reading": "ma"
+    }
+   ]
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "你做什么工作？",
+   "reading": "Nǐ zuò shénme gōngzuò?",
+   "vi": "Bạn làm công việc gì?",
+   "en": "What is your job?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "做",
+     "reading": "zuò"
+    },
+    {
+     "text": "什么",
+     "reading": "shénme"
+    },
+    {
+     "text": "工作",
+     "reading": "gōngzuò"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "我是老师，在学校工作。你呢？",
+   "reading": "Wǒ shì lǎoshī, zài xuéxiào gōngzuò. Nǐ ne?",
+   "vi": "Tôi là giáo viên, làm việc ở trường. Còn bạn?",
+   "en": "I am a teacher and work at a school. And you?",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "老师",
+     "reading": "lǎoshī"
+    },
+    {
+     "text": "在",
+     "reading": "zài"
+    },
+    {
+     "text": "学校",
+     "reading": "xuéxiào"
+    },
+    {
+     "text": "工作",
+     "reading": "gōngzuò"
+    },
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "呢",
+     "reading": "ne"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "我在公司工作，我是经理。",
+   "reading": "Wǒ zài gōngsī gōngzuò, wǒ shì jīnglǐ.",
+   "vi": "Tôi làm ở công ty, tôi là quản lý.",
+   "en": "I work at a company. I am a manager.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "在",
+     "reading": "zài"
+    },
+    {
+     "text": "公司",
+     "reading": "gōngsī"
+    },
+    {
+     "text": "工作",
+     "reading": "gōngzuò"
+    },
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "经理",
+     "reading": "jīnglǐ"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "你忙吗？",
+   "reading": "Nǐ máng ma?",
+   "vi": "Bạn bận không?",
+   "en": "Are you busy?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "忙",
+     "reading": "máng"
+    },
+    {
+     "text": "吗",
+     "reading": "ma"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "很忙！",
+   "reading": "Hěn máng!",
+   "vi": "Bận lắm!",
+   "en": "Very busy!",
+   "tokens": [
+    {
+     "text": "很",
+     "reading": "hěn"
+    },
+    {
+     "text": "忙",
+     "reading": "máng"
+    }
+   ]
+  }
+ ],
+ "reading": {
+  "title": "Cả nhà đi làm",
+  "titleEn": "A working family",
+  "lines": [
+   {
+    "text": "我是小红，我在工厂工作。",
+    "reading": "Wǒ shì Xiǎohóng, wǒ zài gōngchǎng gōngzuò.",
+    "vi": "Tôi là Tiểu Hồng, tôi làm việc ở nhà máy.",
+    "en": "I am Xiaohong and I work at a factory.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "小红",
+      "reading": "Xiǎohóng"
+     },
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "在",
+      "reading": "zài"
+     },
+     {
+      "text": "工厂",
+      "reading": "gōngchǎng"
+     },
+     {
+      "text": "工作",
+      "reading": "gōngzuò"
+     }
+    ]
+   },
+   {
+    "text": "我爸爸是医生。",
+    "reading": "Wǒ bàba shì yīshēng.",
+    "vi": "Bố tôi là bác sĩ.",
+    "en": "My father is a doctor.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "爸爸",
+      "reading": "bàba"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "医生",
+      "reading": "yīshēng"
+     }
+    ]
+   },
+   {
+    "text": "我妈妈在学校工作，她是老师。",
+    "reading": "Wǒ māma zài xuéxiào gōngzuò, tā shì lǎoshī.",
+    "vi": "Mẹ tôi làm việc ở trường, bà là giáo viên.",
+    "en": "My mother works at a school. She is a teacher.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "妈妈",
+      "reading": "māma"
+     },
+     {
+      "text": "在",
+      "reading": "zài"
+     },
+     {
+      "text": "学校",
+      "reading": "xuéxiào"
+     },
+     {
+      "text": "工作",
+      "reading": "gōngzuò"
+     },
+     {
+      "text": "她",
+      "reading": "tā"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "老师",
+      "reading": "lǎoshī"
+     }
+    ]
+   },
+   {
+    "text": "我弟弟是学生。",
+    "reading": "Wǒ dìdi shì xuésheng.",
+    "vi": "Em trai tôi là sinh viên.",
+    "en": "My younger brother is a student.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "弟弟",
+      "reading": "dìdi"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "学生",
+      "reading": "xuésheng"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "Tiểu Hồng làm việc ở đâu?",
+    "questionEn": "Where does Xiaohong work?",
+    "options": [
+     {
+      "text": "公司",
+      "reading": "gōngsī"
+     },
+     {
+      "text": "工厂",
+      "reading": "gōngchǎng"
+     },
+     {
+      "text": "学校",
+      "reading": "xuéxiào"
+     }
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Bố làm nghề gì?",
+    "questionEn": "What does the father do?",
+    "options": [
+     {
+      "text": "医生",
+      "reading": "yīshēng"
+     },
+     {
+      "text": "老师",
+      "reading": "lǎoshī"
+     },
+     {
+      "text": "经理",
+      "reading": "jīnglǐ"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "question": "Ai là sinh viên?",
+    "questionEn": "Who is a student?",
+    "options": [
+     {
+      "text": "妈妈",
+      "reading": "māma"
+     },
+     {
+      "text": "爸爸",
+      "reading": "bàba"
+     },
+     {
+      "text": "弟弟",
+      "reading": "dìdi"
+     }
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

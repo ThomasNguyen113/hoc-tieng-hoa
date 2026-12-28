@@ -1,0 +1,719 @@
+{
+ "id": "zh-04",
+ "title": "Số đếm và số điện thoại",
+ "titleEn": "Numbers and phone numbers",
+ "names": [
+  "小明",
+  "安娜",
+  "小红"
+ ],
+ "vocab": [
+  {
+   "id": "zh-ling",
+   "text": "零",
+   "reading": "líng",
+   "vi": "không (số 0)",
+   "en": "zero",
+   "note": "Hán Việt: linh."
+  },
+  {
+   "id": "zh-yi",
+   "text": "一",
+   "reading": "yī",
+   "vi": "một",
+   "en": "one",
+   "note": "Hán Việt: nhất."
+  },
+  {
+   "id": "zh-er",
+   "text": "二",
+   "reading": "èr",
+   "vi": "hai",
+   "en": "two",
+   "note": "Hán Việt: nhị."
+  },
+  {
+   "id": "zh-san",
+   "text": "三",
+   "reading": "sān",
+   "vi": "ba",
+   "en": "three",
+   "note": "Hán Việt: tam."
+  },
+  {
+   "id": "zh-wu",
+   "text": "五",
+   "reading": "wǔ",
+   "vi": "năm",
+   "en": "five",
+   "note": "Hán Việt: ngũ."
+  },
+  {
+   "id": "zh-liu",
+   "text": "六",
+   "reading": "liù",
+   "vi": "sáu",
+   "en": "six",
+   "note": "Hán Việt: lục."
+  },
+  {
+   "id": "zh-ba",
+   "text": "八",
+   "reading": "bā",
+   "vi": "tám",
+   "en": "eight",
+   "note": "Hán Việt: bát."
+  },
+  {
+   "id": "zh-jiu",
+   "text": "九",
+   "reading": "jiǔ",
+   "vi": "chín",
+   "en": "nine",
+   "note": "Hán Việt: cửu."
+  },
+  {
+   "id": "zh-de",
+   "text": "的",
+   "reading": "de",
+   "vi": "của",
+   "en": "’s (belonging to)",
+   "note": "Đọc nhẹ, không có thanh."
+  },
+  {
+   "id": "zh-dianhua",
+   "text": "电话",
+   "reading": "diànhuà",
+   "vi": "điện thoại",
+   "en": "telephone",
+   "note": "Hán Việt: điện thoại."
+  },
+  {
+   "id": "zh-haoma",
+   "text": "号码",
+   "reading": "hàomǎ",
+   "vi": "số (điện thoại, phòng)",
+   "en": "number",
+   "note": "Hán Việt: hiệu mã."
+  },
+  {
+   "id": "zh-duoshao",
+   "text": "多少",
+   "reading": "duōshao",
+   "vi": "bao nhiêu",
+   "en": "how many, what number",
+   "note": "Hán Việt: đa thiểu."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Ghép số đến 99",
+   "explain": "Giống tiếng Việt: 十五 là “mười lăm”, 二十 là “hai mươi”, 二十三 là “hai mươi ba”. Số 4 (四), 7 (七), 10 (十) đã học ở bài trước.",
+   "explainEn": "Build numbers by position: 十五 is ten-five (15), 二十三 is two-ten-three (23).",
+   "examples": [
+    {
+     "text": "十五",
+     "reading": "Shí wǔ",
+     "vi": "mười lăm (15)",
+     "en": "fifteen",
+     "tokens": [
+      {
+       "text": "十",
+       "reading": "shí"
+      },
+      {
+       "text": "五",
+       "reading": "wǔ"
+      }
+     ]
+    },
+    {
+     "text": "二十",
+     "reading": "Èr shí",
+     "vi": "hai mươi (20)",
+     "en": "twenty",
+     "tokens": [
+      {
+       "text": "二",
+       "reading": "èr"
+      },
+      {
+       "text": "十",
+       "reading": "shí"
+      }
+     ]
+    },
+    {
+     "text": "二十三",
+     "reading": "Èr shí sān",
+     "vi": "hai mươi ba (23)",
+     "en": "twenty-three",
+     "tokens": [
+      {
+       "text": "二",
+       "reading": "èr"
+      },
+      {
+       "text": "十",
+       "reading": "shí"
+      },
+      {
+       "text": "三",
+       "reading": "sān"
+      }
+     ]
+    },
+    {
+     "text": "九十九",
+     "reading": "Jiǔ shí jiǔ",
+     "vi": "chín mươi chín (99)",
+     "en": "ninety-nine",
+     "tokens": [
+      {
+       "text": "九",
+       "reading": "jiǔ"
+      },
+      {
+       "text": "十",
+       "reading": "shí"
+      },
+      {
+       "text": "九",
+       "reading": "jiǔ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Của ai thì đặt người đó trước",
+   "explain": "Ngược với tiếng Việt: “số của tôi” nói là 我的号码, tức “tôi – của – số”.",
+   "explainEn": "The owner comes first: 我的号码 is “my number”.",
+   "examples": [
+    {
+     "text": "我的号码",
+     "reading": "Wǒ de hàomǎ",
+     "vi": "số của tôi",
+     "en": "my number",
+     "tokens": [
+      {
+       "text": "我",
+       "reading": "wǒ"
+      },
+      {
+       "text": "的",
+       "reading": "de"
+      },
+      {
+       "text": "号码",
+       "reading": "hàomǎ"
+      }
+     ]
+    },
+    {
+     "text": "小明的电话",
+     "reading": "Xiǎomíng de diànhuà",
+     "vi": "điện thoại của Tiểu Minh",
+     "en": "Xiaoming’s phone",
+     "tokens": [
+      {
+       "text": "小明",
+       "reading": "Xiǎomíng"
+      },
+      {
+       "text": "的",
+       "reading": "de"
+      },
+      {
+       "text": "电话",
+       "reading": "diànhuà"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Đọc số điện thoại",
+   "explain": "Đọc từng số một. Ở Trung Quốc, số 1 trong số điện thoại thường đọc là yāo để khỏi nhầm với 七 (qī).",
+   "explainEn": "Read digit by digit. In mainland China, 1 in phone numbers is usually read yāo.",
+   "examples": []
+  }
+ ],
+ "sentences": [
+  {
+   "text": "你的号码是多少？",
+   "reading": "Nǐ de hàomǎ shì duōshao?",
+   "vi": "Số của bạn là bao nhiêu?",
+   "en": "What is your number?",
+   "tokens": [
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "的",
+     "reading": "de"
+    },
+    {
+     "text": "号码",
+     "reading": "hàomǎ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "多少",
+     "reading": "duōshao"
+    }
+   ]
+  },
+  {
+   "text": "我的号码是八五九。",
+   "reading": "Wǒ de hàomǎ shì bā wǔ jiǔ.",
+   "vi": "Số của tôi là 859.",
+   "en": "My number is 859.",
+   "tokens": [
+    {
+     "text": "我",
+     "reading": "wǒ"
+    },
+    {
+     "text": "的",
+     "reading": "de"
+    },
+    {
+     "text": "号码",
+     "reading": "hàomǎ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "八",
+     "reading": "bā"
+    },
+    {
+     "text": "五",
+     "reading": "wǔ"
+    },
+    {
+     "text": "九",
+     "reading": "jiǔ"
+    }
+   ]
+  },
+  {
+   "text": "他的电话号码是多少？",
+   "reading": "Tā de diànhuà hàomǎ shì duōshao?",
+   "vi": "Số điện thoại của anh ấy là bao nhiêu?",
+   "en": "What is his phone number?",
+   "tokens": [
+    {
+     "text": "他",
+     "reading": "tā"
+    },
+    {
+     "text": "的",
+     "reading": "de"
+    },
+    {
+     "text": "电话",
+     "reading": "diànhuà"
+    },
+    {
+     "text": "号码",
+     "reading": "hàomǎ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "多少",
+     "reading": "duōshao"
+    }
+   ]
+  },
+  {
+   "text": "是零三六二。",
+   "reading": "Shì líng sān liù èr.",
+   "vi": "Là 0362.",
+   "en": "It is 0362.",
+   "tokens": [
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "零",
+     "reading": "líng"
+    },
+    {
+     "text": "三",
+     "reading": "sān"
+    },
+    {
+     "text": "六",
+     "reading": "liù"
+    },
+    {
+     "text": "二",
+     "reading": "èr"
+    }
+   ]
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "安娜，你的电话号码是多少？",
+   "reading": "Ānnà, nǐ de diànhuà hàomǎ shì duōshao?",
+   "vi": "Anna, số điện thoại của bạn là bao nhiêu?",
+   "en": "Anna, what is your phone number?",
+   "tokens": [
+    {
+     "text": "安娜",
+     "reading": "Ānnà"
+    },
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "的",
+     "reading": "de"
+    },
+    {
+     "text": "电话",
+     "reading": "diànhuà"
+    },
+    {
+     "text": "号码",
+     "reading": "hàomǎ"
+    },
+    {
+     "text": "是",
+     "reading": "shì"
+    },
+    {
+     "text": "多少",
+     "reading": "duōshao"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "零九八三五六。你的呢？",
+   "reading": "Líng jiǔ bā sān wǔ liù. Nǐ de ne?",
+   "vi": "098356. Còn của bạn?",
+   "en": "098356. And yours?",
+   "tokens": [
+    {
+     "text": "零",
+     "reading": "líng"
+    },
+    {
+     "text": "九",
+     "reading": "jiǔ"
+    },
+    {
+     "text": "八",
+     "reading": "bā"
+    },
+    {
+     "text": "三",
+     "reading": "sān"
+    },
+    {
+     "text": "五",
+     "reading": "wǔ"
+    },
+    {
+     "text": "六",
+     "reading": "liù"
+    },
+    {
+     "text": "你",
+     "reading": "nǐ"
+    },
+    {
+     "text": "的",
+     "reading": "de"
+    },
+    {
+     "text": "呢",
+     "reading": "ne"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "零九二七四八。",
+   "reading": "Líng jiǔ èr qī sì bā.",
+   "vi": "092748.",
+   "en": "092748.",
+   "tokens": [
+    {
+     "text": "零",
+     "reading": "líng"
+    },
+    {
+     "text": "九",
+     "reading": "jiǔ"
+    },
+    {
+     "text": "二",
+     "reading": "èr"
+    },
+    {
+     "text": "七",
+     "reading": "qī"
+    },
+    {
+     "text": "四",
+     "reading": "sì"
+    },
+    {
+     "text": "八",
+     "reading": "bā"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "安娜",
+    "reading": "Ānnà"
+   },
+   "text": "谢谢！",
+   "reading": "Xièxie!",
+   "vi": "Cảm ơn!",
+   "en": "Thank you!",
+   "tokens": [
+    {
+     "text": "谢谢",
+     "reading": "xièxie"
+    }
+   ]
+  },
+  {
+   "speaker": {
+    "text": "小明",
+    "reading": "Xiǎomíng"
+   },
+   "text": "不客气。",
+   "reading": "Bú kèqi.",
+   "vi": "Không có gì.",
+   "en": "You are welcome.",
+   "tokens": [
+    {
+     "text": "不客气",
+     "reading": "bú kèqi"
+    }
+   ]
+  }
+ ],
+ "reading": {
+  "title": "Danh bạ",
+  "titleEn": "A contact list",
+  "lines": [
+   {
+    "text": "我叫小红。",
+    "reading": "Wǒ jiào Xiǎohóng.",
+    "vi": "Tôi tên là Tiểu Hồng.",
+    "en": "My name is Xiaohong.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "叫",
+      "reading": "jiào"
+     },
+     {
+      "text": "小红",
+      "reading": "Xiǎohóng"
+     }
+    ]
+   },
+   {
+    "text": "我的号码是九五六。",
+    "reading": "Wǒ de hàomǎ shì jiǔ wǔ liù.",
+    "vi": "Số của tôi là 956.",
+    "en": "My number is 956.",
+    "tokens": [
+     {
+      "text": "我",
+      "reading": "wǒ"
+     },
+     {
+      "text": "的",
+      "reading": "de"
+     },
+     {
+      "text": "号码",
+      "reading": "hàomǎ"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "九",
+      "reading": "jiǔ"
+     },
+     {
+      "text": "五",
+      "reading": "wǔ"
+     },
+     {
+      "text": "六",
+      "reading": "liù"
+     }
+    ]
+   },
+   {
+    "text": "小明的号码是九六五。",
+    "reading": "Xiǎomíng de hàomǎ shì jiǔ liù wǔ.",
+    "vi": "Số của Tiểu Minh là 965.",
+    "en": "Xiaoming’s number is 965.",
+    "tokens": [
+     {
+      "text": "小明",
+      "reading": "Xiǎomíng"
+     },
+     {
+      "text": "的",
+      "reading": "de"
+     },
+     {
+      "text": "号码",
+      "reading": "hàomǎ"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "九",
+      "reading": "jiǔ"
+     },
+     {
+      "text": "六",
+      "reading": "liù"
+     },
+     {
+      "text": "五",
+      "reading": "wǔ"
+     }
+    ]
+   },
+   {
+    "text": "安娜的号码是四二七。",
+    "reading": "Ānnà de hàomǎ shì sì èr qī.",
+    "vi": "Số của Anna là 427.",
+    "en": "Anna’s number is 427.",
+    "tokens": [
+     {
+      "text": "安娜",
+      "reading": "Ānnà"
+     },
+     {
+      "text": "的",
+      "reading": "de"
+     },
+     {
+      "text": "号码",
+      "reading": "hàomǎ"
+     },
+     {
+      "text": "是",
+      "reading": "shì"
+     },
+     {
+      "text": "四",
+      "reading": "sì"
+     },
+     {
+      "text": "二",
+      "reading": "èr"
+     },
+     {
+      "text": "七",
+      "reading": "qī"
+     }
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "question": "Số 965 là của ai?",
+    "questionEn": "Whose number is 965?",
+    "options": [
+     {
+      "text": "小红",
+      "reading": "Xiǎohóng"
+     },
+     {
+      "text": "小明",
+      "reading": "Xiǎomíng"
+     },
+     {
+      "text": "安娜",
+      "reading": "Ānnà"
+     }
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Số của Anna là bao nhiêu?",
+    "questionEn": "What is Anna’s number?",
+    "options": [
+     {
+      "vi": "472",
+      "en": "472"
+     },
+     {
+      "vi": "427",
+      "en": "427"
+     },
+     {
+      "vi": "742",
+      "en": "742"
+     }
+    ],
+    "answer": 1
+   },
+   {
+    "question": "Số của Tiểu Hồng là bao nhiêu?",
+    "questionEn": "What is Xiaohong’s number?",
+    "options": [
+     {
+      "vi": "956",
+      "en": "956"
+     },
+     {
+      "vi": "965",
+      "en": "965"
+     },
+     {
+      "vi": "659",
+      "en": "659"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

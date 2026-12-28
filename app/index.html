@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'">
+  <meta name="theme-color" content="#4a2a8a">
+  <title>Vở học tiếng Hoa</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a href="#/">Vở học tiếng Hoa</a>
+    <details>
+      <summary>Cách hiển thị / Display</summary>
+      <form id="display">
+        <label>Nghĩa / Meaning
+          <select name="meaning">
+            <option value="both">Tiếng Việt + English</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+        <label>Chữ / Script
+          <select name="script">
+            <option value="both">汉字 + pinyin</option>
+            <option value="pinyin">Pinyin</option>
+            <option value="hanzi">汉字</option>
+          </select>
+        </label>
+      </form>
+    </details>
+  </header>
+  <main></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

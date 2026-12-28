@@ -1,0 +1,10 @@
+{
+  "name": "hoc-ngoai-ngu",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs --open",
+    "test": "node --test --experimental-test-coverage --test-coverage-include=app/js/core/** --test-coverage-include=server.mjs"
+  }
+}
