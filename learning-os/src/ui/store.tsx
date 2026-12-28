@@ -145,12 +145,17 @@ const IDLE_MS = 90_000;
 export function useStudyTime(lang: Lang, skill: Skill): void {
   const { update, device, lastTouch } = useApp();
   useEffect(() => {
-    const timer = setInterval(() => {
-      if (DeviceState.currentState !== 'active' || Date.now() - lastTouch.current > IDLE_MS) return;
+    let from = Date.now();
+    const count = () => {
       const now = new Date();
-      update((state) => act.addStudyTime(state, { day: dayOf(now), at: now.getTime(), lang, skill, seconds: TICK_SECONDS, device }));
-    }, TICK_SECONDS * 1000);
-    return () => clearInterval(timer);
+      const seconds = Math.min(TICK_SECONDS, Math.round((now.getTime() - from) / 1000));
+      from = now.getTime();
+      if (seconds < 1 || DeviceState.currentState !== 'active' || from - lastTouch.current > IDLE_MS) return;
+      update((state) => act.addStudyTime(state, { day: dayOf(now), at: now.getTime(), lang, skill, seconds, device }));
+    };
+    const timer = setInterval(count, TICK_SECONDS * 1000);
+    // Moving on to the next step keeps the seconds since the last count.
+    return () => { clearInterval(timer); count(); };
   }, [lang, skill, update, device, lastTouch]);
 }
 
